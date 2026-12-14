@@ -12,6 +12,7 @@ import {
   X,
 } from "lucide-react";
 import { EASE_OUT_EXPO } from "@/components/KineticPrimitives";
+import { useSmoothScroll } from "@/components/SmoothScrollProvider";
 import type { BrochurePageItem, BrochureProjectItem } from "@/lib/projects";
 
 interface BrochureSheet {
@@ -50,9 +51,15 @@ export function BrochureFlipbook({
   const [mobileDir, setMobileDir] = useState<1 | -1>(1);
   const touchStartXRef = useRef<number | null>(null);
 
+  const { setScrollLocked } = useSmoothScroll();
   const [fullscreenPageIdx, setFullscreenPageIdx] = useState<number | null>(
     null
   );
+
+  useEffect(() => {
+    setScrollLocked(fullscreenPageIdx !== null);
+    return () => setScrollLocked(false);
+  }, [fullscreenPageIdx, setScrollLocked]);
 
   const markTransitioningSheet = useCallback((sheetIdx: number) => {
     if (flipTimerRef.current) clearTimeout(flipTimerRef.current);
@@ -659,6 +666,7 @@ export function BrochureFlipbook({
             role="dialog"
             aria-modal="true"
             aria-label={`${brochure.clientName} Brochure Fullscreen Viewer`}
+            data-lenis-prevent
             className="fixed inset-0 z-[120] flex flex-col items-center justify-center bg-black/88 p-4 backdrop-blur-md sm:p-8"
             onClick={() => setFullscreenPageIdx(null)}
           >

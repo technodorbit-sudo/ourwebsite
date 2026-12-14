@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { BrochureFlipbook } from "@/components/BrochureFlipbook";
 import { HeroCanvas } from "@/components/HeroCanvas";
+import { useSmoothScroll } from "@/components/SmoothScrollProvider";
 import {
   ClosingConsultBanner,
   EASE_OUT_EXPO,
@@ -197,8 +198,10 @@ function ProjectBrowserPreview({
 
 export function ProjectsPageShowcase() {
   const reducedMotion = useReducedMotionPreference();
+  const { setScrollLocked } = useSmoothScroll();
   const progressRef = useRef<number>(0.42);
   const heroWrapRef = useRef<HTMLElement | null>(null);
+  const modalScrollRef = useRef<HTMLDivElement | null>(null);
   const [activeFilter, setActiveFilter] =
     useState<PortfolioFilter>("All Works");
   const [expandedProject, setExpandedProject] =
@@ -225,7 +228,14 @@ export function ProjectsPageShowcase() {
   }, [reducedMotion]);
 
   useEffect(() => {
-    if (!expandedProject) return;
+    if (!expandedProject) {
+      setScrollLocked(false);
+      return;
+    }
+    setScrollLocked(true);
+    if (modalScrollRef.current) {
+      modalScrollRef.current.scrollTop = 0;
+    }
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         setExpandedProject(null);
@@ -233,8 +243,11 @@ export function ProjectsPageShowcase() {
       }
     };
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [expandedProject]);
+    return () => {
+      setScrollLocked(false);
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [expandedProject, setScrollLocked]);
 
   const showWebsites =
     activeFilter === "All Works" || activeFilter === "Websites";
@@ -578,6 +591,7 @@ export function ProjectsPageShowcase() {
             role="dialog"
             aria-modal="true"
             aria-label={`${expandedProject.name} Preview`}
+            data-lenis-prevent
             className="fixed inset-0 z-[120] flex items-center justify-center bg-black/88 p-4 backdrop-blur-md sm:p-8"
             onClick={() => {
               setExpandedProject(null);
@@ -612,7 +626,12 @@ export function ProjectsPageShowcase() {
                 </button>
               </div>
 
-              <div className="max-h-[calc(100vh-132px)] overflow-y-auto overscroll-contain rounded-xl border border-white/15 bg-td-bg shadow-2xl sm:max-h-[78vh]">
+              <div
+                ref={modalScrollRef}
+                data-lenis-prevent
+                onWheel={(e) => e.stopPropagation()}
+                className="max-h-[calc(100vh-132px)] overflow-y-auto overscroll-contain rounded-xl border border-white/15 bg-td-bg shadow-2xl sm:max-h-[78vh]"
+              >
                 <img
                   src={
                     expandedProject.expandedPreviewImage ??

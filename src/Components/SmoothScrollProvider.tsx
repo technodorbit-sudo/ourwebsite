@@ -18,10 +18,12 @@ gsap.registerPlugin(ScrollTrigger);
 
 interface SmoothScrollContextValue {
   scrollTo: (target: string | number) => void;
+  setScrollLocked: (locked: boolean) => void;
 }
 
 const SmoothScrollContext = createContext<SmoothScrollContextValue>({
   scrollTo: () => {},
+  setScrollLocked: () => {},
 });
 
 export function useSmoothScroll() {
@@ -113,9 +115,22 @@ export function SmoothScrollProvider({ children }: { children: ReactNode }) {
     }
   }, []);
 
+  const setScrollLocked = useCallback((locked: boolean) => {
+    if (typeof document === "undefined") return;
+    if (locked) {
+      lenisRef.current?.stop();
+      document.documentElement.style.overflow = "hidden";
+      document.body.style.overflow = "hidden";
+    } else {
+      document.documentElement.style.overflow = "";
+      document.body.style.overflow = "";
+      lenisRef.current?.start();
+    }
+  }, []);
+
   return (
     <MotionConfig reducedMotion="user">
-      <SmoothScrollContext.Provider value={{ scrollTo }}>
+      <SmoothScrollContext.Provider value={{ scrollTo, setScrollLocked }}>
         {children}
       </SmoothScrollContext.Provider>
     </MotionConfig>

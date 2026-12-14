@@ -147,7 +147,10 @@ export function PolicyPageShowcase({ policy }: { policy: PolicyDocument }) {
         <div className="mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-12">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,3.7fr)_minmax(0,8.3fr)] lg:items-start lg:gap-12">
             {/* Sticky Sidebar: Clause Jump + All Policy Switcher + Direct Help */}
-            <aside className="min-w-0 space-y-4 lg:sticky lg:top-24 lg:max-h-[calc(100vh-112px)] lg:overflow-y-auto lg:pr-1 xl:space-y-5 xl:top-28 xl:max-h-none xl:overflow-visible xl:pr-0">
+            <aside
+              data-lenis-prevent
+              className="min-w-0 space-y-4 lg:sticky lg:top-24 lg:max-h-[calc(100vh-112px)] lg:overflow-y-auto lg:pr-1 xl:space-y-5 xl:top-28 xl:max-h-none xl:overflow-visible xl:pr-0"
+            >
               {/* On This Page */}
               <div className="overflow-hidden rounded-[22px] border border-td-ink/[0.1] bg-td-panel p-5 shadow-[var(--td-card-shadow)]">
                 <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-td-cyan">

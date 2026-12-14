@@ -3,10 +3,11 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { Check, Copy, Mail, MessageSquare } from "lucide-react";
+import { CheckCircle2, Loader2, Send } from "lucide-react";
 import { SERVICE_DETAIL_PAGES } from "@/lib/innerPages";
-import { FOOTER_BRAND } from "@/lib/closing";
 
+const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
+const WEB3FORMS_ACCESS_KEY = "8b9ec994-7e2a-4620-be25-217b9c1912a7";
 const WHATSAPP_URL_BASE = "https://wa.me/919687567294?text=";
 
 export function ContactConsultationForm() {
@@ -26,7 +27,9 @@ export function ContactConsultationForm() {
   );
   const [details, setDetails] = useState("");
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
-  const [copied, setCopied] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [successMsg, setSuccessMsg] = useState<string | null>(null);
+  const [lastWhatsappUrl, setLastWhatsappUrl] = useState<string | null>(null);
 
   useEffect(() => {
     if (initialService) {
@@ -77,36 +80,82 @@ export function ContactConsultationForm() {
     return true;
   };
 
-  const handleOpenEmail = (event: React.FormEvent) => {
+  const handleSubmit = async (event: React.FormEvent) => {
     event.preventDefault();
-    if (!validate()) return;
-    const subject = encodeURIComponent(
-      `Project Inquiry: ${selectedServices[0] ?? "Techno Dorbit Consultation"} — ${name.trim()}`
-    );
-    const body = encodeURIComponent(buildBriefText());
-    window.location.href = `mailto:${FOOTER_BRAND.email}?subject=${subject}&body=${body}`;
-  };
+    if (submitting || !validate()) return;
 
-  const handleOpenWhatsApp = () => {
-    if (!validate()) return;
-    const url = `${WHATSAPP_URL_BASE}${encodeURIComponent(buildBriefText())}`;
-    window.open(url, "_blank", "noopener,noreferrer");
-  };
+    setSuccessMsg(null);
+    setSubmitting(true);
 
-  const handleCopyBrief = async () => {
-    if (!validate()) return;
+    const briefText = buildBriefText();
+    const whatsappUrl = `${WHATSAPP_URL_BASE}${encodeURIComponent(briefText)}`;
+    setLastWhatsappUrl(whatsappUrl);
+
+    // Open WhatsApp synchronously inside the user gesture so browsers do not block the tab
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+
+    const chosenServices =
+      selectedServices.length > 0
+        ? selectedServices.join(", ")
+        : "General Digital Consultation";
+
+    const payload = {
+      access_key: WEB3FORMS_ACCESS_KEY,
+      subject: `New Website Inquiry from ${name.trim()} — Techno Dorbit`,
+      from_name: "Techno Dorbit Website",
+      name: name.trim(),
+      company: company.trim() || "Not specified",
+      email: email.trim() || "Not provided",
+      phone: phone.trim() || "Not provided",
+      region,
+      services: chosenServices,
+      message: briefText,
+    };
+
     try {
-      await navigator.clipboard.writeText(buildBriefText());
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2600);
+      const response = await fetch(WEB3FORMS_ENDPOINT, {
+        method: "POST",
+        keepalive: true,
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(payload),
+      });
+
+      const result = (await response.json()) as {
+        success?: boolean;
+        message?: string;
+      };
+
+      if (response.ok && result.success !== false) {
+        setSuccessMsg(
+          "Your inquiry has been sent to our Gmail and opened in WhatsApp. We will get back to you shortly!"
+        );
+        setName("");
+        setCompany("");
+        setEmail("");
+        setPhone("");
+        setSelectedServices(initialService ? [initialService] : []);
+        setDetails("");
+      } else {
+        setErrorMsg(
+          result.message ||
+            "Could not send email automatically. Please try again or continue on WhatsApp."
+        );
+      }
     } catch {
-      setErrorMsg("Copy failed cleanly — please copy manually or use Email / WhatsApp below.");
+      setErrorMsg(
+        "Network error while sending email. You can still message us directly on WhatsApp."
+      );
+    } finally {
+      setSubmitting(false);
     }
   };
 
   return (
     <form
-      onSubmit={handleOpenEmail}
+      onSubmit={handleSubmit}
       noValidate
       className="relative min-w-0 overflow-hidden rounded-[26px] border border-td-cyan/24 bg-td-panel p-5 shadow-[var(--td-card-shadow)] sm:p-8"
     >
@@ -119,7 +168,7 @@ export function ContactConsultationForm() {
         Share your project brief
       </h2>
       <p className="mt-1.5 text-[14px] leading-[1.6] text-td-ink/64">
-        Select the services you need and send directly via Email or WhatsApp.
+        Select the services you need and click Send—your inquiry goes straight to our Gmail and WhatsApp.
       </p>
 
       {/* Services multi-select chips */}
@@ -272,39 +321,44 @@ export function ContactConsultationForm() {
         </p>
       )}
 
-      {/* Action Buttons */}
-      <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+      {successMsg && (
+        <div
+          role="status"
+          className="mt-4 flex flex-col gap-1.5 rounded-xl border border-td-aqua/40 bg-td-aqua/10 px-4 py-3 text-[13.5px] text-td-aqua"
+        >
+          <div className="flex items-start gap-2">
+            <CheckCircle2 className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
+            <span>{successMsg}</span>
+          </div>
+          {lastWhatsappUrl && (
+            <a
+              href={lastWhatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="pl-6 text-[12.5px] font-medium text-td-cyan underline underline-offset-4 hover:text-td-aqua"
+            >
+              WhatsApp didn&apos;t open? Click here to send on WhatsApp &rarr;
+            </a>
+          )}
+        </div>
+      )}
+
+      {/* Single Primary Submit Button */}
+      <div className="mt-6">
         <button
           type="submit"
-          className="inline-flex h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-td-ink px-6 text-[14.5px] font-medium text-td-btn-ink shadow-[0_12px_30px_rgba(3,7,18,0.22)] transition-colors duration-200 hover:bg-td-cyan hover:text-td-btn-ink sm:w-auto"
+          disabled={submitting}
+          className="inline-flex h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-td-ink px-7 text-[15px] font-medium text-td-btn-ink shadow-[0_12px_30px_rgba(3,7,18,0.22)] transition-all duration-200 hover:bg-td-cyan hover:text-td-btn-ink disabled:cursor-not-allowed disabled:opacity-65 sm:w-auto"
         >
-          <Mail className="size-4" aria-hidden="true" />
-          <span>Send via Email App</span>
-        </button>
-
-        <button
-          type="button"
-          onClick={handleOpenWhatsApp}
-          className="inline-flex h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full border border-td-aqua/45 bg-td-aqua/10 px-5 text-[14.5px] font-medium text-td-aqua transition-colors duration-200 hover:bg-td-aqua/20 sm:w-auto"
-        >
-          <MessageSquare className="size-4" aria-hidden="true" />
-          <span>Send on WhatsApp</span>
-        </button>
-
-        <button
-          type="button"
-          onClick={handleCopyBrief}
-          className="inline-flex h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full border border-td-ink/14 bg-td-bg px-4.5 text-[13.5px] font-medium text-td-ink/84 transition-colors duration-200 hover:border-td-cyan/45 hover:text-td-ink sm:w-auto"
-        >
-          {copied ? (
+          {submitting ? (
             <>
-              <Check className="size-4 text-td-aqua" aria-hidden="true" />
-              <span className="text-td-aqua">Brief Copied</span>
+              <Loader2 className="size-4 animate-spin" aria-hidden="true" />
+              <span>Sending...</span>
             </>
           ) : (
             <>
-              <Copy className="size-4" aria-hidden="true" />
-              <span>Copy Brief</span>
+              <Send className="size-4" aria-hidden="true" />
+              <span>Send</span>
             </>
           )}
         </button>
