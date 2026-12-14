@@ -1,0 +1,275 @@
+export interface Metadata {
+  title: string;
+  description: string;
+  keywords?: readonly string[];
+  alternates?: {
+    canonical?: string;
+    languages?: Record<string, string>;
+  };
+  openGraph?: Record<string, unknown>;
+  twitter?: Record<string, unknown>;
+  robots?: Record<string, unknown>;
+}
+import { FOOTER_BRAND } from "@/lib/closing";
+import { getContactPhones } from "@/lib/contactNumbers";
+import { SERVICE_DETAIL_PAGES, type ServiceDetailPage } from "@/lib/innerPages";
+import { AROMINES_BROCHURE, FEATURED_PROJECTS, GRAPHIC_DESIGN_LOGOS } from "@/lib/projects";
+
+export const SITE_URL = (
+  import.meta.env?.VITE_SITE_URL || "https://technodorbit.com"
+).replace(/\/+$/, "");
+
+export const SITE_NAME = FOOTER_BRAND.name;
+
+export const INDIA_CORE_KEYWORDS: readonly string[] = [
+  "Website Development Company in India",
+  "Web Development Company India",
+  "Custom Website Development India",
+  "Website Design Company in India",
+  "Shopify Development Company India",
+  "WordPress Development Company India",
+  "eCommerce Website Development India",
+  "CRM Software Development Company India",
+  "ERP Software Development India",
+  "SEO Services in India",
+  "Best SEO Company in India",
+  "Digital Marketing Agency in India",
+  "Mobile App Development Company India",
+  "Graphic Design Services India",
+  "2D Animated Video Company India",
+  "Techno Dorbit",
+];
+
+export interface PageMetadataOptions {
+  title: string;
+  description: string;
+  path: string;
+  keywords?: readonly string[];
+  noIndex?: boolean;
+}
+
+export function createPageMetadata({
+  title,
+  description,
+  path,
+  keywords = [],
+  noIndex = false,
+}: PageMetadataOptions): Metadata {
+  const normalizedPath = path === "/" ? "/" : `/${path.replace(/^\/+/, "")}`;
+  const canonicalUrl = `${SITE_URL}${normalizedPath === "/" ? "" : normalizedPath}`;
+  const mergedKeywords = Array.from(
+    new Set([...keywords, ...INDIA_CORE_KEYWORDS])
+  );
+
+  return {
+    title,
+    description,
+    keywords: mergedKeywords,
+    alternates: {
+      canonical: normalizedPath,
+      languages: {
+        "en-IN": normalizedPath,
+        "x-default": normalizedPath,
+      },
+    },
+    openGraph: {
+      type: "website",
+      locale: "en_IN",
+      url: canonicalUrl,
+      siteName: SITE_NAME,
+      title,
+      description,
+      images: [
+        {
+          url: "/opengraph-image",
+          width: 1200,
+          height: 630,
+          alt: `${SITE_NAME} — Website Development, CRM, ERP & SEO Services in India`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/twitter-image"],
+    },
+    robots: {
+      index: !noIndex,
+      follow: true,
+      googleBot: {
+        index: !noIndex,
+        follow: true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
+    },
+  };
+}
+
+export function buildGlobalGraphJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "ProfessionalService"],
+        "@id": `${SITE_URL}/#organization`,
+        name: SITE_NAME,
+        url: SITE_URL,
+        logo: {
+          "@type": "ImageObject",
+          url: `${SITE_URL}/logo.png`,
+        },
+        image: `${SITE_URL}/opengraph-image`,
+        email: FOOTER_BRAND.email,
+        telephone: [FOOTER_BRAND.phone, FOOTER_BRAND.secondaryPhone],
+        description: FOOTER_BRAND.description,
+        areaServed: [
+          {
+            "@type": "Country",
+            name: "India",
+          },
+          "Worldwide",
+        ],
+        sameAs: [FOOTER_BRAND.instagramHref],
+        contactPoint: getContactPhones().map((p) => ({
+          "@type": "ContactPoint",
+          telephone: p.number,
+          email: FOOTER_BRAND.email,
+          contactType: "sales",
+          areaServed: ["IN", "Worldwide"],
+        })),
+        serviceType: SERVICE_DETAIL_PAGES.map((s) => s.name),
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: SITE_URL,
+        name: SITE_NAME,
+        description:
+          "Website development company in India delivering custom websites, Shopify, WordPress, CRM, ERP, mobile apps, SEO and digital marketing.",
+        inLanguage: "en-IN",
+        publisher: {
+          "@id": `${SITE_URL}/#organization`,
+        },
+      },
+    ],
+  };
+}
+
+export function buildBreadcrumbJsonLd(
+  items: ReadonlyArray<{ name: string; path: string }>
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: item.name,
+      item: `${SITE_URL}${item.path === "/" ? "" : item.path}`,
+    })),
+  };
+}
+
+export function buildFaqJsonLd(
+  faqs: ReadonlyArray<{ question: string; answer: string }>
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  };
+}
+
+export function buildHomeServiceCatalogJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Core IT & Digital Services by Techno Dorbit",
+    itemListElement: SERVICE_DETAIL_PAGES.map((service, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: service.name,
+      url: `${SITE_URL}/services/${service.slug}`,
+      description: service.summary,
+    })),
+  };
+}
+
+export function buildServiceDetailJsonLd(service: ServiceDetailPage) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: service.name,
+    description: service.seoDescription,
+    serviceType: service.name,
+    url: `${SITE_URL}/services/${service.slug}`,
+    areaServed: [
+      {
+        "@type": "Country",
+        name: "India",
+      },
+      "Worldwide",
+    ],
+    provider: {
+      "@id": `${SITE_URL}/#organization`,
+    },
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: `${service.name} Deliverables`,
+      itemListElement: service.deliverables.map((item) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: item.title,
+          description: item.detail,
+        },
+      })),
+    },
+  };
+}
+
+export function buildProjectsCollectionJsonLd() {
+  const portfolioWorks = [
+    ...FEATURED_PROJECTS.map((project) => ({
+      name: `${project.name} — ${project.industry}`,
+      description: project.summary,
+    })),
+    {
+      name: `${AROMINES_BROCHURE.clientName} — ${AROMINES_BROCHURE.title}`,
+      description: AROMINES_BROCHURE.subtitle,
+    },
+    ...GRAPHIC_DESIGN_LOGOS.map((logo) => ({
+      name: `${logo.clientName} — ${logo.category}`,
+      description: logo.tagline,
+    })),
+  ];
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "Techno Dorbit Client Portfolio",
+    url: `${SITE_URL}/projects`,
+    publisher: {
+      "@id": `${SITE_URL}/#organization`,
+    },
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: portfolioWorks.map((work, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        name: work.name,
+        description: work.description,
+      })),
+    },
+  };
+}

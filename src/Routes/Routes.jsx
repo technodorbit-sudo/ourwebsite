@@ -1,54 +1,84 @@
-import {
-    createBrowserRouter,
-  } from "react-router-dom";
-import Layout2 from "../Layout/Layout2";
-import Layout6 from "../Layout/Layout6";
-import Home2 from "../Pages/Home2";
-import AboutDark from "../Pages/AboutDark";
-import ServicePageDark from "../Pages/ServicePageDark";
-import ServiceDetailsCenterDark from "../Pages/ServiceDetailsCenterDark";
-import ContactPage from "../Pages/ContactPage";
-import PrivacyPolicy from "../Pages/PrivacyPolicy";
-import TermsConditions from "../Pages/TermsConditions";
+import { createBrowserRouter, Navigate } from "react-router-dom";
+import AppRootLayout from "../Layout/AppRootLayout.tsx";
+import HomePage from "../Pages/HomePage.tsx";
+import AboutPage from "../Pages/AboutPage.tsx";
+import ServicesPage from "../Pages/ServicesPage.tsx";
+import ServiceDetailPage from "../Pages/ServiceDetailPage.tsx";
+import IndustriesPage from "../Pages/IndustriesPage.tsx";
+import ProjectsPage from "../Pages/ProjectsPage.tsx";
+import ContactPage from "../Pages/ContactPage.tsx";
+import PolicyPage from "../Pages/PolicyPage.tsx";
 
 export const router = createBrowserRouter([
-    {
-      path: "/",
-      element: <Layout2></Layout2>,
-      children: [
-        {
-          index: true,
-          element: <Home2></Home2>,
-        }
-      ]
-    },
-    {
-      element: <Layout6></Layout6>,
-      children: [
-        {
-            path: "about",
-            element:<AboutDark></AboutDark> ,
-        }, 
-        {
-          path: "service",
-          element:<ServicePageDark></ServicePageDark> ,
-        }, 
-        {
-          path: "service/service-details",
-          element:<ServiceDetailsCenterDark></ServiceDetailsCenterDark> ,
-        },                                  
-        {
-          path: "contact",
-          element:<ContactPage></ContactPage> ,
-        },
-        {
-          path: "privacy-policy",
-          element:<PrivacyPolicy></PrivacyPolicy> ,
-        },
-        {
-          path: "terms-conditions",
-          element:<TermsConditions></TermsConditions> ,
-        }                                                                                 
-      ],
-    }
-  ]);
+  {
+    path: "/",
+    element: <AppRootLayout />,
+    children: [
+      {
+        index: true,
+        element: <HomePage />,
+      },
+      {
+        path: "about",
+        element: <AboutPage />,
+      },
+      {
+        path: "services",
+        element: <ServicesPage />,
+      },
+      {
+        path: "services/:slug",
+        element: <ServiceDetailPage />,
+      },
+      {
+        path: "industries",
+        element: <IndustriesPage />,
+      },
+      {
+        path: "projects",
+        element: <ProjectsPage />,
+      },
+      {
+        path: "contact",
+        element: <ContactPage />,
+      },
+      {
+        path: "privacy-policy",
+        element: <PolicyPage slug="privacy-policy" />,
+      },
+      {
+        path: "terms-and-conditions",
+        element: <PolicyPage slug="terms-and-conditions" />,
+      },
+      {
+        path: "refund-policy",
+        element: <PolicyPage slug="refund-policy" />,
+      },
+      {
+        path: "cookie-policy",
+        element: <PolicyPage slug="cookie-policy" />,
+      },
+      {
+        path: "disclaimer",
+        element: <PolicyPage slug="disclaimer" />,
+      },
+      // Legacy route redirects from previous site structure
+      {
+        path: "service",
+        element: <Navigate to="/services" replace />,
+      },
+      {
+        path: "service/service-details",
+        element: <Navigate to="/services" replace />,
+      },
+      {
+        path: "terms-conditions",
+        element: <Navigate to="/terms-and-conditions" replace />,
+      },
+      {
+        path: "*",
+        element: <Navigate to="/" replace />,
+      },
+    ],
+  },
+]);
