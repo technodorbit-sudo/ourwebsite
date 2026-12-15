@@ -18,8 +18,8 @@ function ChannelIcon({ id }: { id: string }) {
 
 export default function ContactPage() {
   usePageSeo(
-    "Contact Website, CRM & SEO Company in India | Techno Dorbit",
-    "Start your custom website, WordPress, Shopify store, CRM, ERP software, mobile app, SEO or digital marketing project across India with Techno Dorbit."
+    "Contact Website, CRM & SEO Experts | Techno Dorbit",
+    "Start your custom website, WordPress, Shopify store, CRM, ERP software, mobile app or SEO project across India with Techno Dorbit."
   );
 
   return (

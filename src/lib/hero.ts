@@ -14,10 +14,10 @@ export interface WorkspaceMetricCard {
 }
 
 export const HERO_COPY = {
-  eyebrow: "DIGITAL SOLUTIONS FOR AMBITIOUS BUSINESSES",
-  headline: "One Digital Partner. Every Solution Your Business Needs.",
+  eyebrow: "FULL-STACK WEB, SOFTWARE & GROWTH PARTNER",
+  headline: "Website Development, Software & SEO Built for Scale",
   subheadline:
-    "We help businesses across India and worldwide build powerful digital experiences, streamline operations and grow online. From custom websites and eCommerce stores to CRM & ERP systems, mobile apps, SEO, branding, digital marketing and animated videos — we bring your ideas to life.",
+    "We help ambitious businesses across India and worldwide build fast custom websites, Shopify & WordPress stores, CRM & ERP systems, mobile apps, technical SEO, graphic branding, digital marketing and animated videos.",
   ctaLabel: "Start a Project",
   scrollCuePrefix: "Scroll",
   scrollCueSuffix: "to open",

@@ -50,8 +50,8 @@ export function TiltGlassCard({
   return (
     <motion.div
       layout={layout && !reducedMotion ? "position" : false}
-      initial={reducedMotion ? false : { opacity: 0, y: 22 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={reducedMotion ? false : { y: 18 }}
+      whileInView={{ y: 0 }}
       viewport={{ once: true, amount: 0.04 }}
       transition={{
         duration: reducedMotion ? 0 : 0.65,

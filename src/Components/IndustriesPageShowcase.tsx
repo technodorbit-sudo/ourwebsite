@@ -254,8 +254,8 @@ export function IndustriesPageShowcase() {
             </SplitHeading>
 
             <motion.p
-              initial={reducedMotion ? false : { opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={reducedMotion ? false : { y: 12 }}
+              animate={{ y: 0 }}
               transition={{
                 duration: reducedMotion ? 0 : 0.72,
                 delay: reducedMotion ? 0 : 0.2,
@@ -267,8 +267,8 @@ export function IndustriesPageShowcase() {
             </motion.p>
 
             <motion.div
-              initial={reducedMotion ? false : { opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={reducedMotion ? false : { y: 12 }}
+              animate={{ y: 0 }}
               transition={{
                 duration: reducedMotion ? 0 : 0.55,
                 delay: reducedMotion ? 0 : 0.25,
@@ -393,7 +393,7 @@ export function IndustriesPageShowcase() {
 
             {/* Right Active Sector Blueprint Canvas */}
             <div className="min-w-0 overflow-hidden rounded-[26px] border border-td-cyan/24 bg-td-panel p-6 shadow-[var(--td-card-shadow)] sm:p-8">
-              <AnimatePresence mode="wait">
+              <AnimatePresence mode="wait" initial={false}>
                 <motion.div
                   key={activeIndustry.id}
                   initial={reducedMotion ? false : { opacity: 0, y: 8 }}

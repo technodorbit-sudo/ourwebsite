@@ -133,8 +133,8 @@ export function FaqSection() {
               return (
                 <motion.li
                   key={item.id}
-                  initial={reducedMotion ? false : { opacity: 0, y: 16 }}
-                  whileInView={{ opacity: 1, y: 0 }}
+                  initial={reducedMotion ? false : { y: 14 }}
+                  whileInView={{ y: 0 }}
                   viewport={{ once: true, amount: 0.15 }}
                   transition={{
                     duration: reducedMotion ? 0 : 0.45,
@@ -174,8 +174,8 @@ export function FaqSection() {
         {/* Right Column: Sticky Live Answer Console Window */}
         <div className="lg:pt-2">
           <motion.div
-            initial={reducedMotion ? false : { opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            initial={reducedMotion ? false : { y: 18 }}
+            whileInView={{ y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{
               duration: reducedMotion ? 0 : 0.55,

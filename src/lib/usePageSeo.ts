@@ -1,6 +1,7 @@
 import { useEffect } from "react";
+import { SITE_URL } from "@/lib/seo";
 
-export function usePageSeo(title: string, description?: string) {
+export function usePageSeo(title: string, description?: string, path?: string) {
   useEffect(() => {
     document.title = title;
     if (description) {
@@ -12,5 +13,17 @@ export function usePageSeo(title: string, description?: string) {
       }
       meta.setAttribute("content", description);
     }
-  }, [title, description]);
+
+    const rawPath = path ?? window.location.pathname;
+    const normalizedPath =
+      rawPath === "/" ? "/" : `/${rawPath.replace(/^\/+|\/+$/g, "")}`;
+    const canonicalHref = `${SITE_URL}${normalizedPath}`;
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.setAttribute("rel", "canonical");
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute("href", canonicalHref);
+  }, [title, description, path]);
 }

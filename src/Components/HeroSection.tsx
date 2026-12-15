@@ -177,11 +177,11 @@ export function HeroSection() {
           </h1>
 
           <motion.p
-            initial={reducedMotion ? false : { opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={reducedMotion ? false : { y: 8 }}
+            animate={{ y: 0 }}
             transition={{
-              duration: reducedMotion ? 0 : 0.72,
-              delay: reducedMotion ? 0 : 0.22,
+              duration: reducedMotion ? 0 : 0.55,
+              delay: reducedMotion ? 0 : 0.08,
               ease: [0.22, 1, 0.36, 1],
             }}
             className="mt-4 max-w-[660px] text-[14.5px] font-normal leading-[1.6] text-pretty text-td-ink/82 sm:mt-4 sm:text-[15.5px] xl:mt-6"
@@ -191,11 +191,11 @@ export function HeroSection() {
 
           {/* Primary Contrast Pill CTA with Animated Sweep + Magnetic Micro-Interaction */}
           <motion.div
-            initial={reducedMotion ? false : { opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={reducedMotion ? false : { y: 8 }}
+            animate={{ y: 0 }}
             transition={{
-              duration: reducedMotion ? 0 : 0.72,
-              delay: reducedMotion ? 0 : 0.34,
+              duration: reducedMotion ? 0 : 0.55,
+              delay: reducedMotion ? 0 : 0.14,
               ease: [0.22, 1, 0.36, 1],
             }}
             className="mt-5 sm:mt-6 xl:mt-8"

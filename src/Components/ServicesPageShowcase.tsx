@@ -227,8 +227,8 @@ export function ServicesPageShowcase() {
             </SplitHeading>
 
             <motion.p
-              initial={reducedMotion ? false : { opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={reducedMotion ? false : { y: 12 }}
+              animate={{ y: 0 }}
               transition={{
                 duration: reducedMotion ? 0 : 0.72,
                 delay: reducedMotion ? 0 : 0.2,
@@ -241,8 +241,8 @@ export function ServicesPageShowcase() {
 
             {/* Quick Discipline Launcher Bar */}
             <motion.div
-              initial={reducedMotion ? false : { opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={reducedMotion ? false : { y: 12 }}
+              animate={{ y: 0 }}
               transition={{
                 duration: reducedMotion ? 0 : 0.72,
                 delay: reducedMotion ? 0 : 0.3,
@@ -288,8 +288,8 @@ export function ServicesPageShowcase() {
             </motion.div>
 
             <motion.div
-              initial={reducedMotion ? false : { opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={reducedMotion ? false : { y: 10 }}
+              animate={{ y: 0 }}
               transition={{
                 duration: reducedMotion ? 0 : 0.55,
                 delay: reducedMotion ? 0 : 0.18,
@@ -719,7 +719,7 @@ export function ServicesPageShowcase() {
 
               {/* Active Stage Live Services & Outcome */}
               <div className="p-6 sm:p-7">
-                <AnimatePresence mode="wait">
+                <AnimatePresence mode="wait" initial={false}>
                   <motion.div
                     key={activeStage.number}
                     initial={reducedMotion ? false : { opacity: 0, y: 8 }}

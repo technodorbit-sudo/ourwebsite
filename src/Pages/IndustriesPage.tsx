@@ -7,8 +7,8 @@ import { usePageSeo } from "@/lib/usePageSeo";
 
 export default function IndustriesPage() {
   usePageSeo(
-    "Industries We Serve in India | Retail, B2B, Healthcare, AgriTech & SaaS | Techno Dorbit",
-    "Industry-specific custom websites, Shopify stores, WordPress portals, CRM, ERP software, mobile apps and SEO built for businesses across India and worldwide."
+    "Industries We Serve Across India | Techno Dorbit",
+    "Custom websites, Shopify stores, WordPress portals, CRM & ERP software for retail, B2B, healthcare, AgriTech & SaaS companies across India."
   );
 
   return (

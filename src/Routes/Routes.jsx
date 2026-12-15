@@ -8,6 +8,7 @@ import IndustriesPage from "../Pages/IndustriesPage.tsx";
 import ProjectsPage from "../Pages/ProjectsPage.tsx";
 import ContactPage from "../Pages/ContactPage.tsx";
 import PolicyPage from "../Pages/PolicyPage.tsx";
+import VadodaraWebsiteDevelopmentPage from "../Pages/VadodaraWebsiteDevelopmentPage.tsx";
 
 export const router = createBrowserRouter([
   {
@@ -41,6 +42,10 @@ export const router = createBrowserRouter([
       {
         path: "contact",
         element: <ContactPage />,
+      },
+      {
+        path: "website-development-company-in-vadodara",
+        element: <VadodaraWebsiteDevelopmentPage />,
       },
       {
         path: "privacy-policy",

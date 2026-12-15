@@ -27,7 +27,7 @@ export const FOOTER_BRAND = {
   logoSrc: "/logo.png",
   logoAlt: "Techno Dorbit IT and digital solutions logo",
   description:
-    "IT and digital solutions company helping Indian and international businesses grow through custom websites, apps, CRM, ERP, SEO, branding and digital marketing.",
+    "IT and digital solutions agency helping Indian and international businesses grow through custom websites, apps, CRM, ERP, SEO, branding and digital marketing.",
   email: "technodorbit@gmail.com",
   emailHref: "mailto:technodorbit@gmail.com",
   phone: "+91 96875 67294",
@@ -68,6 +68,7 @@ export const FOOTER_COLUMNS: readonly FooterColumnGroup[] = [
     links: [
       { label: "Graphic Design & Branding", href: "/services/graphic-design-branding" },
       { label: "Animated Videos", href: "/services/animated-videos-motion-graphics" },
+      { label: "Regional SEO (Gujarat)", href: "/website-development-company-in-vadodara" },
       { label: "All Services", href: "/services" },
       { label: "Industries", href: "/industries" },
     ],

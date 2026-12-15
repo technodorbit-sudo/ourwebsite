@@ -64,9 +64,9 @@ export const SERVICE_DETAIL_PAGES: readonly ServiceDetailPage[] = [
     headline: "Custom-coded websites engineered around your business",
     summary:
       "We design and develop bespoke, mobile-responsive websites and custom web applications tailored to your exact brand structure, customer journey and performance goals.",
-    seoTitle: "Custom Website Development Company in India | Responsive Web Apps | Techno Dorbit",
+    seoTitle: "Custom Website Development in India | Techno Dorbit",
     seoDescription:
-      "Custom website development company in India building fast responsive business websites, landing pages and custom web applications for Indian startups and enterprises.",
+      "Custom website development company in India building fast mobile-responsive business sites, landing pages and custom web applications.",
     keywords: [
       "Custom Website Development India",
       "Website Development Company in India",
@@ -158,9 +158,9 @@ export const SERVICE_DETAIL_PAGES: readonly ServiceDetailPage[] = [
     headline: "Clean WordPress websites your team can update effortlessly",
     summary:
       "We craft reliable corporate WordPress websites, focused landing pages and custom WordPress solutions structured for clean publishing, fast loading and easy content management.",
-    seoTitle: "WordPress Website Development Company in India | Corporate Sites | Techno Dorbit",
+    seoTitle: "WordPress Development Company India | Techno Dorbit",
     seoDescription:
-      "Trusted WordPress development company in India delivering corporate websites, high-converting landing pages and custom WordPress solutions pan-India.",
+      "Trusted WordPress development company in India delivering corporate websites, high-converting landing pages and custom WordPress solutions.",
     keywords: [
       "WordPress Development Company India",
       "WordPress Website Design India",
@@ -252,9 +252,9 @@ export const SERVICE_DETAIL_PAGES: readonly ServiceDetailPage[] = [
     headline: "Online stores designed for smooth shopping and strong conversions",
     summary:
       "From complete Shopify store launches to custom theme adjustments, we build eCommerce websites that showcase your products clearly and simplify checkout across devices.",
-    seoTitle: "Shopify Development Company in India | eCommerce Store & Themes | Techno Dorbit",
+    seoTitle: "Shopify Store Development India | Techno Dorbit",
     seoDescription:
-      "Complete Shopify development agency in India: Shopify store setup, custom eCommerce website design, UPI/Razorpay checkout integration and custom themes.",
+      "Complete Shopify development agency in India offering store setup, custom eCommerce website design, UPI/Razorpay checkout and tailored themes.",
     keywords: [
       "Shopify Development Company India",
       "Shopify Store Setup India",
@@ -346,9 +346,9 @@ export const SERVICE_DETAIL_PAGES: readonly ServiceDetailPage[] = [
     headline: "Customer and lead management built around how your team sells",
     summary:
       "Stop losing inquiries in scattered chats and spreadsheets. We build custom CRM systems tailored to your sales stages, follow-up reminders and client relationships.",
-    seoTitle: "Custom CRM Software Development Company in India | Lead & Sales CRM | Techno Dorbit",
+    seoTitle: "Custom CRM Software Development India | Techno Dorbit",
     seoDescription:
-      "Custom CRM software development company in India building sales lead pipelines, customer management dashboards and automated business workflows.",
+      "Custom CRM software company in India building sales lead pipelines, customer management dashboards and automated business follow-ups.",
     keywords: [
       "CRM Software Development Company India",
       "Custom CRM Development India",
@@ -440,9 +440,9 @@ export const SERVICE_DETAIL_PAGES: readonly ServiceDetailPage[] = [
     headline: "Streamlined business operations, inventory and reporting in one system",
     summary:
       "We develop integrated ERP solutions that connect inventory management, billing, vendor approvals and internal workflows—replacing manual registers and disconnected files.",
-    seoTitle: "ERP Software Development Company in India | Custom Inventory & Billing | Techno Dorbit",
+    seoTitle: "ERP Software Development in India | Techno Dorbit",
     seoDescription:
-      "Custom ERP software development company in India automating inventory, GST billing, purchase approvals and multi-branch operations.",
+      "Custom ERP software company in India automating inventory tracking, GST billing, vendor approvals and multi-branch operations.",
     keywords: [
       "ERP Software Development Company India",
       "Custom ERP Development India",
@@ -534,15 +534,15 @@ export const SERVICE_DETAIL_PAGES: readonly ServiceDetailPage[] = [
     headline: "Help high-intent customers find your business organically on search",
     summary:
       "We combine technical SEO cleanups, structured on-page optimization and ethical off-page authority building so your website performs clearly for both search engines and visitors.",
-    seoTitle: "Best SEO Services Company in India | Technical, On-Page & Local SEO | Techno Dorbit",
+    seoTitle: "Technical, On-Page & Local SEO India | Techno Dorbit",
     seoDescription:
-      "Results-focused SEO company in India offering technical SEO audits, on-page optimization, off-page authority building and pan-India Google search growth.",
+      "Results-focused SEO company in India offering technical SEO audits, on-page structure, local SEO and ethical off-page authority growth.",
     keywords: [
       "SEO Company in India",
       "Best SEO Services India",
       "Technical SEO Agency India",
       "On-Page SEO Services India",
-      "Search Engine Optimization India",
+      "Local SEO Services India",
     ],
     outcomeFocus:
       "Turn your website into a durable search channel that steadily improves visibility across local, national and international queries.",
@@ -628,9 +628,9 @@ export const SERVICE_DETAIL_PAGES: readonly ServiceDetailPage[] = [
     headline: "Cohesive brand identity and marketing visuals that earn instant trust",
     summary:
       "From distinctive custom logos and complete brand guidelines to brochures, pamphlets, flyers and daily social media creatives, we craft visual assets your customers remember.",
-    seoTitle: "Graphic Design & Branding Agency in India | Logos & Brochures | Techno Dorbit",
+    seoTitle: "Graphic Design, Logos & Brochures | Techno Dorbit",
     seoDescription:
-      "Creative graphic design agency in India crafting custom brand logos, corporate brochures, pamphlets, flyers and high-converting social media creatives.",
+      "Creative graphic design agency in India crafting custom brand logos, company brochures, pamphlets, flyers and high-converting social visuals.",
     keywords: [
       "Graphic Design Company India",
       "Custom Logo Design India",
@@ -722,9 +722,9 @@ export const SERVICE_DETAIL_PAGES: readonly ServiceDetailPage[] = [
     headline: "Targeted campaigns built to grow visibility, leads and sales",
     summary:
       "We plan and manage practical online promotion across Google Ads, Meta Ads and social media—connecting persuasive creatives directly with clear conversion tracking.",
-    seoTitle: "Digital Marketing Agency in India | Google Ads & Meta Ads Lead Gen | Techno Dorbit",
+    seoTitle: "Digital Marketing, Google & Meta Ads | Techno Dorbit",
     seoDescription:
-      "Performance digital marketing agency in India driving qualified leads and online sales through Google Ads, Meta Ads and targeted social campaigns.",
+      "Performance digital marketing agency in India generating qualified leads and store sales through Google Search Ads, Meta Ads & social campaigns.",
     keywords: [
       "Digital Marketing Agency in India",
       "Google Ads Agency India",
@@ -816,9 +816,9 @@ export const SERVICE_DETAIL_PAGES: readonly ServiceDetailPage[] = [
     headline: "Explain what your business does clearly in crisp animated motion",
     summary:
       "We produce engaging 2D animated videos, product explainers, promotional reels and clean motion graphics built to capture attention on websites, social feeds and presentations.",
-    seoTitle: "2D Animated Explainer Video Company in India | Motion Graphics | Techno Dorbit",
+    seoTitle: "2D Animated Explainer Videos India | Techno Dorbit",
     seoDescription:
-      "2D animated video and motion graphics studio in India creating product explainers, promo reels and marketing videos for Indian brands and startups.",
+      "2D animated video and motion graphics studio in India creating product explainers, promo reels and brand animations for growing companies.",
     keywords: [
       "2D Animated Video Company India",
       "Explainer Video Production India",
@@ -910,9 +910,9 @@ export const SERVICE_DETAIL_PAGES: readonly ServiceDetailPage[] = [
     headline: "Scalable business and mobile apps built for everyday reliability",
     summary:
       "We build custom mobile applications and business software focused on smooth performance, intuitive screens and clean integration with your website, CRM or ERP backend.",
-    seoTitle: "Mobile & Web Application Development Company in India | Custom Apps | Techno Dorbit",
+    seoTitle: "Mobile & Web App Development India | Techno Dorbit",
     seoDescription:
-      "Application development company in India building custom Android/iOS mobile apps, internal portals and scalable business software synced with CRM & ERP.",
+      "Application development company in India building custom Android/iOS mobile apps, portals and scalable business software synced with CRM & ERP.",
     keywords: [
       "Application Development Company India",
       "Mobile App Development Company in India",
@@ -1016,16 +1016,16 @@ export function getServiceBySlug(slug: string): ServiceDetailPage | undefined {
 
 export const SERVICES_OVERVIEW_COPY = {
   eyebrow: "OUR 10 CORE SERVICES",
-  headline: "Complete digital solutions built under one roof",
+  headline: "Complete website, software & SEO solutions under one roof",
   description:
     "Explore every service Techno Dorbit provides for Indian and international businesses—from custom websites, WordPress and Shopify stores to CRM, ERP, mobile apps, SEO, graphic design, digital marketing and animated videos.",
 } as const;
 
 export const ABOUT_PAGE_COPY = {
   eyebrow: "ABOUT TECHNO DORBIT",
-  headline: "Your reliable digital technology partner from idea to scale",
+  headline: "Your reliable website, software & digital partner from idea to scale",
   description:
-    "Techno Dorbit is an IT and digital solutions company helping startups, small and medium businesses and established enterprises across India and worldwide establish their digital presence, automate operations and grow online.",
+    "Techno Dorbit is an IT and website development company helping startups, small and medium businesses and established enterprises across India and worldwide build digital presence, automate operations and grow online.",
   visionMissionHeading: "Our vision, mission and the values behind every project",
   visionMissionSubtitle:
     "Every website, store, CRM, ERP system, application and marketing campaign is guided by clear purpose, dependable execution and long-term partnership.",

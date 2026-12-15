@@ -23,20 +23,20 @@ export function SiteLoader() {
       setPhase((prev) => (prev === "visible" ? "exiting" : prev));
       removeTimer = setTimeout(() => {
         setPhase("done");
-      }, 340);
+      }, 200);
     };
 
     const minTimer = setTimeout(() => {
       minDone = true;
       tryExit();
-    }, 680);
+    }, 220);
 
     // Fallback ceiling in case slow external/cached assets delay window load
     const maxTimer = setTimeout(() => {
       minDone = true;
       loadDone = true;
       tryExit();
-    }, 1500);
+    }, 550);
 
     const onLoad = () => {
       loadDone = true;
@@ -65,7 +65,7 @@ export function SiteLoader() {
       role="status"
       aria-live="polite"
       aria-label="Loading Techno Dorbit"
-      className={`fixed inset-0 z-[180] flex flex-col items-center justify-center bg-td-bg/98 backdrop-blur-2xl transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+      className={`fixed inset-0 z-[180] flex flex-col items-center justify-center bg-td-bg/92 backdrop-blur-xl transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] ${
         isExiting
           ? "pointer-events-none scale-[1.03] opacity-0"
           : "opacity-100"

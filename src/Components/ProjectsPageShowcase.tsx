@@ -308,8 +308,8 @@ export function ProjectsPageShowcase() {
             </SplitHeading>
 
             <motion.p
-              initial={reducedMotion ? false : { opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={reducedMotion ? false : { y: 12 }}
+              animate={{ y: 0 }}
               transition={{
                 duration: reducedMotion ? 0 : 0.65,
                 delay: reducedMotion ? 0 : 0.16,
@@ -322,8 +322,8 @@ export function ProjectsPageShowcase() {
 
             {/* Filter Dock */}
             <motion.div
-              initial={reducedMotion ? false : { opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={reducedMotion ? false : { y: 10 }}
+              animate={{ y: 0 }}
               transition={{
                 duration: reducedMotion ? 0 : 0.5,
                 delay: reducedMotion ? 0 : 0.22,

@@ -56,9 +56,10 @@ export const FAQ_ITEMS: readonly FaqItem[] = [
   },
   {
     id: "support",
-    question: "Does Techno Dorbit provide website development, SEO and support across India?",
+    question:
+      "Does Techno Dorbit provide website development, SEO and ongoing support across India?",
     answer:
-      "Yes. As a website development, CRM, ERP and SEO company serving businesses across India and worldwide, we handle complete strategy, design, development, Google/Meta Ads and ongoing search optimization with transparent milestone support.",
+      "Yes. Serving Gujarat, pan-India and international clients, we deliver custom websites, Shopify and WordPress stores, CRM, ERP, Google/Meta Ads and long-term SEO growth with transparent milestone support.",
     sourceLabel: "Pan-India & Global Support",
   },
 ] as const;

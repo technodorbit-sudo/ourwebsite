@@ -181,8 +181,8 @@ export function AboutPageShowcase() {
             </SplitHeading>
 
             <motion.p
-              initial={reducedMotion ? false : { opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={reducedMotion ? false : { y: 12 }}
+              animate={{ y: 0 }}
               transition={{
                 duration: reducedMotion ? 0 : 0.72,
                 delay: reducedMotion ? 0 : 0.2,
@@ -195,8 +195,8 @@ export function AboutPageShowcase() {
 
             {/* Verified Partner Capabilities Highlight Strip */}
             <motion.div
-              initial={reducedMotion ? false : { opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={reducedMotion ? false : { y: 12 }}
+              animate={{ y: 0 }}
               transition={{
                 duration: reducedMotion ? 0 : 0.65,
                 delay: reducedMotion ? 0 : 0.3,
@@ -231,8 +231,8 @@ export function AboutPageShowcase() {
             </motion.div>
 
             <motion.div
-              initial={reducedMotion ? false : { opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={reducedMotion ? false : { y: 12 }}
+              animate={{ y: 0 }}
               transition={{
                 duration: reducedMotion ? 0 : 0.72,
                 delay: reducedMotion ? 0 : 0.38,
@@ -433,8 +433,8 @@ export function AboutPageShowcase() {
                   <motion.button
                     key={val.number}
                     type="button"
-                    initial={reducedMotion ? false : { opacity: 0, y: 16 }}
-                    whileInView={{ opacity: 1, y: 0 }}
+                    initial={reducedMotion ? false : { y: 14 }}
+                    whileInView={{ y: 0 }}
                     viewport={{ once: true, amount: 0.2 }}
                     transition={{
                       duration: reducedMotion ? 0 : 0.5,
@@ -621,7 +621,7 @@ export function AboutPageShowcase() {
                 </div>
 
                 <div className="p-6">
-                  <AnimatePresence mode="wait">
+                  <AnimatePresence mode="wait" initial={false}>
                     <motion.div
                       key={activeStep.number}
                       initial={reducedMotion ? false : { opacity: 0, y: 8 }}
@@ -801,8 +801,8 @@ export function AboutPageShowcase() {
                     {active ? (
                       <motion.div
                         key={`open-${pillar.id}`}
-                        initial={reducedMotion ? false : { opacity: 0, y: 8 }}
-                        animate={{ opacity: 1, y: 0 }}
+                        initial={reducedMotion ? false : { y: 8 }}
+                        animate={{ y: 0 }}
                         transition={{
                           duration: reducedMotion ? 0 : 0.3,
                           ease: EASE_OUT_EXPO,

@@ -16,8 +16,8 @@ import { usePageSeo } from "@/lib/usePageSeo";
 
 export default function HomePage() {
   usePageSeo(
-    "Website Development Company in India | Custom Web, Shopify, CRM, ERP & SEO | Techno Dorbit",
-    "Best website development company in India offering custom website design, Shopify & WordPress stores, CRM & ERP software, mobile apps, SEO services and digital marketing pan-India."
+    "Website Development Company in India | Techno Dorbit",
+    "Techno Dorbit is a website development company in India building custom websites, Shopify & WordPress stores, CRM, ERP software, mobile apps and SEO."
   );
 
   return (

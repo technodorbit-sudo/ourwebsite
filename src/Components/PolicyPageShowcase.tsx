@@ -113,8 +113,8 @@ export function PolicyPageShowcase({ policy }: { policy: PolicyDocument }) {
             </SplitHeading>
 
             <motion.p
-              initial={reducedMotion ? false : { opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={reducedMotion ? false : { y: 12 }}
+              animate={{ y: 0 }}
               transition={{
                 duration: reducedMotion ? 0 : 0.68,
                 delay: reducedMotion ? 0 : 0.18,
@@ -251,8 +251,8 @@ export function PolicyPageShowcase({ policy }: { policy: PolicyDocument }) {
                 <motion.article
                   key={clause.id}
                   id={clause.id}
-                  initial={reducedMotion ? false : { opacity: 0, y: 16 }}
-                  whileInView={{ opacity: 1, y: 0 }}
+                  initial={reducedMotion ? false : { y: 14 }}
+                  whileInView={{ y: 0 }}
                   viewport={{ once: true, amount: 0.12 }}
                   transition={{
                     duration: reducedMotion ? 0 : 0.5,

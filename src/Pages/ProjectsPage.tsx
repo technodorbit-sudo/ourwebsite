@@ -10,8 +10,8 @@ import { usePageSeo } from "@/lib/usePageSeo";
 
 export default function ProjectsPage() {
   usePageSeo(
-    "Portfolio | Websites, Custom CRM, Brochures & Brand Design in India | Techno Dorbit",
-    "Explore real websites, eCommerce stores, enterprise CRM platforms, interactive 3D brochures and custom brand logo identities engineered by Techno Dorbit for Indian and global clients."
+    "Websites, CRM & Branding Portfolio | Techno Dorbit",
+    "Explore live client websites, eCommerce stores, enterprise CRM platforms, interactive 3D brochures and custom brand logo identities by Techno Dorbit."
   );
 
   return (

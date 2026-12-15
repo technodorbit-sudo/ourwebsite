@@ -169,8 +169,8 @@ export function LogoMarquee() {
       />
 
       <motion.div
-        initial={reducedMotion ? false : { opacity: 0, y: 18 }}
-        whileInView={{ opacity: 1, y: 0 }}
+        initial={reducedMotion ? false : { y: 16 }}
+        whileInView={{ y: 0 }}
         viewport={{ once: true, amount: 0.25 }}
         transition={{
           duration: reducedMotion ? 0 : 0.7,
