@@ -67,7 +67,27 @@ export const router = createBrowserRouter([
         path: "disclaimer",
         element: <PolicyPage slug="disclaimer" />,
       },
-      // Legacy route redirects from previous site structure
+      // Legacy route & SEO redirects
+      {
+        path: "home",
+        element: <Navigate to="/" replace />,
+      },
+      {
+        path: "vadodara",
+        element: <Navigate to="/website-development-company-in-vadodara" replace />,
+      },
+      {
+        path: "location/vadodara",
+        element: <Navigate to="/website-development-company-in-vadodara" replace />,
+      },
+      {
+        path: "locations/vadodara",
+        element: <Navigate to="/website-development-company-in-vadodara" replace />,
+      },
+      {
+        path: "website-development-agency-in-vadodara",
+        element: <Navigate to="/website-development-company-in-vadodara" replace />,
+      },
       {
         path: "service",
         element: <Navigate to="/services" replace />,

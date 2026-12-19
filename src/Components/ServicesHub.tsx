@@ -300,6 +300,8 @@ function CenterHubNode({
           <img
             src="/logo.png"
             alt="Techno Dorbit Core Hub"
+            width={300}
+            height={300}
             className="relative object-contain"
             style={{
               width: `calc(var(--u) * ${logoU})`,
