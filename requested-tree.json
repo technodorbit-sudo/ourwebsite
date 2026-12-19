@@ -1,0 +1,948 @@
+{
+  "sha": "ab136052eb359613e40ce8702c1ee4f1ed08812e",
+  "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/ab136052eb359613e40ce8702c1ee4f1ed08812e",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f45e39f6e71cf5f23a16b5e0a84f98faa826b21",
+      "size": 282,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/6f45e39f6e71cf5f23a16b5e0a84f98faa826b21"
+    },
+    {
+      "path": "next.config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ce0da67f002bc179a2a56bfa5dc68e45409409b",
+      "size": 2599,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/9ce0da67f002bc179a2a56bfa5dc68e45409409b"
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2184f7243339aac87df77dd48e483719f0dd7c9",
+      "size": 50944,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/a2184f7243339aac87df77dd48e483719f0dd7c9"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3fb6fad8e843297faae52e048a3548377a54814",
+      "size": 671,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/d3fb6fad8e843297faae52e048a3548377a54814"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61e36849cf7cfa9f1f71b4a3964a4953e3e243d3",
+      "size": 94,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/61e36849cf7cfa9f1f71b4a3964a4953e3e243d3"
+    },
+    {
+      "path": "public",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5b20ff8f46c647d4afe019171a583abcef5f9afc",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/5b20ff8f46c647d4afe019171a583abcef5f9afc"
+    },
+    {
+      "path": "public/favicon.ico",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d35347d1b031aa6a30fa184cd8da8404b8fdd627",
+      "size": 31450,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/d35347d1b031aa6a30fa184cd8da8404b8fdd627"
+    },
+    {
+      "path": "public/logo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f75530ab9657b89c6d4615e2a81a91e9e1577eb",
+      "size": 31428,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/1f75530ab9657b89c6d4615e2a81a91e9e1577eb"
+    },
+    {
+      "path": "public/projects",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c6f80952ca0234b809910c309931099d81a425ad",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/c6f80952ca0234b809910c309931099d81a425ad"
+    },
+    {
+      "path": "public/projects/acuvon.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d026ba4b3cf611919e9ed015cd895db108a68ab",
+      "size": 159372,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/6d026ba4b3cf611919e9ed015cd895db108a68ab"
+    },
+    {
+      "path": "public/projects/barodaevents-full.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f6d98aa34c25a8ffe24a19880697ca131502433",
+      "size": 665747,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/1f6d98aa34c25a8ffe24a19880697ca131502433"
+    },
+    {
+      "path": "public/projects/barodaevents.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5d8dc17cd7d4f76379108dc33bc48c778f74327",
+      "size": 185262,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/c5d8dc17cd7d4f76379108dc33bc48c778f74327"
+    },
+    {
+      "path": "public/projects/dairyfarm-full.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e02f439d1732c00cf3d7ba1ca7e27e928068541",
+      "size": 283667,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/9e02f439d1732c00cf3d7ba1ca7e27e928068541"
+    },
+    {
+      "path": "public/projects/dairyfarm.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9838932f686f9d43fdc8b6491307bfe4161cb6eb",
+      "size": 155525,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/9838932f686f9d43fdc8b6491307bfe4161cb6eb"
+    },
+    {
+      "path": "public/projects/dsshopline.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "945236ee6f3c5839fc1dff457793866e7c0f5a83",
+      "size": 144876,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/945236ee6f3c5839fc1dff457793866e7c0f5a83"
+    },
+    {
+      "path": "public/projects/graphic-design",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5e45fc82ba3c6814d53eaac1af5ae0baacc5ea50",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/5e45fc82ba3c6814d53eaac1af5ae0baacc5ea50"
+    },
+    {
+      "path": "public/projects/graphic-design/aromines-brochure.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e78416566ec87f725ededadd1bac445339b0b215",
+      "size": 12762792,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/e78416566ec87f725ededadd1bac445339b0b215"
+    },
+    {
+      "path": "public/projects/graphic-design/aromines",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ed44bf1859b8c7368883dd8e430b288adfdfdf3a",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/ed44bf1859b8c7368883dd8e430b288adfdfdf3a"
+    },
+    {
+      "path": "public/projects/graphic-design/aromines/page-1.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7455ceab15a8ac0dec895bf6f2083a91ea06fcd",
+      "size": 347154,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/b7455ceab15a8ac0dec895bf6f2083a91ea06fcd"
+    },
+    {
+      "path": "public/projects/graphic-design/aromines/page-2.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50649a2e4c035f877d821857981aa5b6a1058ad7",
+      "size": 314034,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/50649a2e4c035f877d821857981aa5b6a1058ad7"
+    },
+    {
+      "path": "public/projects/graphic-design/aromines/page-3.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59df9b01a90af5fd4d3a754b1755c41ca8bc7480",
+      "size": 300567,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/59df9b01a90af5fd4d3a754b1755c41ca8bc7480"
+    },
+    {
+      "path": "public/projects/graphic-design/aromines/page-4.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5480bad13bb152befaabaf9e8a591518c295bb06",
+      "size": 316906,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/5480bad13bb152befaabaf9e8a591518c295bb06"
+    },
+    {
+      "path": "public/projects/graphic-design/aromines/page-5.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b307bec0d72d700605ce80e264fe4b341c610967",
+      "size": 303126,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/b307bec0d72d700605ce80e264fe4b341c610967"
+    },
+    {
+      "path": "public/projects/graphic-design/aromines/page-6.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbcaa11b6ac9ad8913197dc08f77bf7813d24fda",
+      "size": 314029,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/bbcaa11b6ac9ad8913197dc08f77bf7813d24fda"
+    },
+    {
+      "path": "public/projects/graphic-design/bhavu-graphics.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13aa44ae00fd70a062315be8036627f1615061df",
+      "size": 49215,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/13aa44ae00fd70a062315be8036627f1615061df"
+    },
+    {
+      "path": "public/projects/graphic-design/marwadi-milan.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e20644b510dd0d329431c355c1d8656469474d9e",
+      "size": 366878,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/e20644b510dd0d329431c355c1d8656469474d9e"
+    },
+    {
+      "path": "public/projects/graphic-design/shree-ganesh.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1630fbabd55a97c0669b4b4dea93439846fa99ce",
+      "size": 93673,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/1630fbabd55a97c0669b4b4dea93439846fa99ce"
+    },
+    {
+      "path": "public/projects/heerconsultancy-full.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d59ee5b18999fa7c477fb73344040ea6f8c38e8",
+      "size": 1031396,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/5d59ee5b18999fa7c477fb73344040ea6f8c38e8"
+    },
+    {
+      "path": "public/projects/heerconsultancy.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2eeda2aebfb68cc48d916d0a35c0fc3ba9421216",
+      "size": 135215,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/2eeda2aebfb68cc48d916d0a35c0fc3ba9421216"
+    },
+    {
+      "path": "public/projects/wedding-invitation-full.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f643718b7132136be8dfa1851902615c28f3b695",
+      "size": 1863842,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/f643718b7132136be8dfa1851902615c28f3b695"
+    },
+    {
+      "path": "public/projects/wedding-invitation.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92cf7727035fd02b9b1ef47bfb1a6e2a162bc765",
+      "size": 176596,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/92cf7727035fd02b9b1ef47bfb1a6e2a162bc765"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "86411dd220a152487d6ad44d5e4d19dbe85758e3",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/86411dd220a152487d6ad44d5e4d19dbe85758e3"
+    },
+    {
+      "path": "src/app",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2f85d82b58ed5f1d25bcf403bb65fa8537ae8d9c",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/2f85d82b58ed5f1d25bcf403bb65fa8537ae8d9c"
+    },
+    {
+      "path": "src/app/about",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "06c2a0c76c9e6924c32c6289d70adaffac6ceb75",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/06c2a0c76c9e6924c32c6289d70adaffac6ceb75"
+    },
+    {
+      "path": "src/app/about/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e22ba4d79ae00b5e837c030c4ec2490b47510a04",
+      "size": 1200,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/e22ba4d79ae00b5e837c030c4ec2490b47510a04"
+    },
+    {
+      "path": "src/app/contact",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6e21cd980abefe9111e5b89b8854d4565617e4a0",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/6e21cd980abefe9111e5b89b8854d4565617e4a0"
+    },
+    {
+      "path": "src/app/contact/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05b751e5a1ff0c6fa2fb1dc66d0e853db0dfbd58",
+      "size": 5592,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/05b751e5a1ff0c6fa2fb1dc66d0e853db0dfbd58"
+    },
+    {
+      "path": "src/app/cookie-policy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7a54caec383cb501c73bf9ece4c9e2fce22b3d4b",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/7a54caec383cb501c73bf9ece4c9e2fce22b3d4b"
+    },
+    {
+      "path": "src/app/cookie-policy/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "340f6caf669412da50f83b944660da5cade7e667",
+      "size": 742,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/340f6caf669412da50f83b944660da5cade7e667"
+    },
+    {
+      "path": "src/app/disclaimer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "087ea103f502b363811d92287809b3ded845e685",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/087ea103f502b363811d92287809b3ded845e685"
+    },
+    {
+      "path": "src/app/disclaimer/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef600b1fe58fe1cf1099bc6b63e06ca8444ce187",
+      "size": 731,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/ef600b1fe58fe1cf1099bc6b63e06ca8444ce187"
+    },
+    {
+      "path": "src/app/globals.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f2b3c7d58ccf4662258e0e5d476e15876afab39",
+      "size": 10591,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/6f2b3c7d58ccf4662258e0e5d476e15876afab39"
+    },
+    {
+      "path": "src/app/industries",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a6498de32f72fbbd9d7c8eab15c3d6541a5a0239",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/a6498de32f72fbbd9d7c8eab15c3d6541a5a0239"
+    },
+    {
+      "path": "src/app/industries/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "913c8f1089d2085ce8fe2fcd864cfb45906c0b95",
+      "size": 1265,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/913c8f1089d2085ce8fe2fcd864cfb45906c0b95"
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f3a9d9a42b9f539da480096e682a14c6a255d93",
+      "size": 2637,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/0f3a9d9a42b9f539da480096e682a14c6a255d93"
+    },
+    {
+      "path": "src/app/manifest.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95cdfccff4b67853686cb98158b68d749358980f",
+      "size": 740,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/95cdfccff4b67853686cb98158b68d749358980f"
+    },
+    {
+      "path": "src/app/opengraph-image.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3759189a00839e406d6280a93739aa9168fa3453",
+      "size": 3001,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/3759189a00839e406d6280a93739aa9168fa3453"
+    },
+    {
+      "path": "src/app/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa9d928d057a66573eefd876337996c046d15b23",
+      "size": 2614,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/fa9d928d057a66573eefd876337996c046d15b23"
+    },
+    {
+      "path": "src/app/privacy-policy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2ebb7d669490556724ed703abddfde971cd57321",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/2ebb7d669490556724ed703abddfde971cd57321"
+    },
+    {
+      "path": "src/app/privacy-policy/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd387c6ac0570b3b10684d53ad24cfd384f8904b",
+      "size": 745,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/cd387c6ac0570b3b10684d53ad24cfd384f8904b"
+    },
+    {
+      "path": "src/app/projects",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ca0430a291ec3e380b63966a8bae997fccb321bd",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/ca0430a291ec3e380b63966a8bae997fccb321bd"
+    },
+    {
+      "path": "src/app/projects/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea139d63a8936b390533d5d7a8ac50935c037745",
+      "size": 1373,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/ea139d63a8936b390533d5d7a8ac50935c037745"
+    },
+    {
+      "path": "src/app/refund-policy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8c40abffe65385a229a93f85bc91ef8133e5b314",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/8c40abffe65385a229a93f85bc91ef8133e5b314"
+    },
+    {
+      "path": "src/app/refund-policy/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9286716be881e22a3b17b3709a93df1a735e67fb",
+      "size": 742,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/9286716be881e22a3b17b3709a93df1a735e67fb"
+    },
+    {
+      "path": "src/app/robots.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c872b2d6eea8a744d3569cbcac88d9417d1e2095",
+      "size": 327,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/c872b2d6eea8a744d3569cbcac88d9417d1e2095"
+    },
+    {
+      "path": "src/app/services",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ec690ca0624311657e4e5878b0e33810ebf10fc4",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/ec690ca0624311657e4e5878b0e33810ebf10fc4"
+    },
+    {
+      "path": "src/app/services/[slug]",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "82f5322fcaf77a69c03edc7aff9b9c8a8a0e9f42",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/82f5322fcaf77a69c03edc7aff9b9c8a8a0e9f42"
+    },
+    {
+      "path": "src/app/services/[slug]/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e20352d1b94632cfdd4b2e914e24de0d1e6b2b6e",
+      "size": 12448,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/e20352d1b94632cfdd4b2e914e24de0d1e6b2b6e"
+    },
+    {
+      "path": "src/app/services/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38e18be0a5713a4ea9d55a5a518abb4637900aa1",
+      "size": 1375,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/38e18be0a5713a4ea9d55a5a518abb4637900aa1"
+    },
+    {
+      "path": "src/app/sitemap.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42fdb2d6d1f69bc1bf5b389cee68a662e366945b",
+      "size": 1403,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/42fdb2d6d1f69bc1bf5b389cee68a662e366945b"
+    },
+    {
+      "path": "src/app/terms-and-conditions",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "63dadbfab4466e31fe4fc57ec0a258f2c4ca7b97",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/63dadbfab4466e31fe4fc57ec0a258f2c4ca7b97"
+    },
+    {
+      "path": "src/app/terms-and-conditions/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "744047d655b5c91e8a324ced89c8a104360dffc5",
+      "size": 762,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/744047d655b5c91e8a324ced89c8a104360dffc5"
+    },
+    {
+      "path": "src/app/twitter-image.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f726ce33286dc6733d02456fab8c381a09fd115",
+      "size": 69,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/8f726ce33286dc6733d02456fab8c381a09fd115"
+    },
+    {
+      "path": "src/components",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ef2ef3bda67821e85a0a52041db56538295dd28b",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/ef2ef3bda67821e85a0a52041db56538295dd28b"
+    },
+    {
+      "path": "src/components/AboutPageShowcase.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99d53fb710a655db652e393df8c49641cf77f139",
+      "size": 43705,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/99d53fb710a655db652e393df8c49641cf77f139"
+    },
+    {
+      "path": "src/components/BrochureFlipbook.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3051311ccbe0acbc814dbae967c5a1aff2fc9a75",
+      "size": 30854,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/3051311ccbe0acbc814dbae967c5a1aff2fc9a75"
+    },
+    {
+      "path": "src/components/ClosingCtaSection.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d1c6fc41c1e56eaa9abada6cf4517366d73518b",
+      "size": 7848,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/6d1c6fc41c1e56eaa9abada6cf4517366d73518b"
+    },
+    {
+      "path": "src/components/ContactConsultationForm.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ba218218bf63a974072bb7e577725042fb3f1d7",
+      "size": 11992,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/5ba218218bf63a974072bb7e577725042fb3f1d7"
+    },
+    {
+      "path": "src/components/CustomCursor.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2a35f65be71d10b5223f98854b118913e5a2543",
+      "size": 7688,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/a2a35f65be71d10b5223f98854b118913e5a2543"
+    },
+    {
+      "path": "src/components/EngineeringAssurance.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7146c45860be9975bf49e602ac99634b86832c3c",
+      "size": 6315,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/7146c45860be9975bf49e602ac99634b86832c3c"
+    },
+    {
+      "path": "src/components/FaqSection.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "044cd9a586d241f316ad32548dc1c761f3b1b3a5",
+      "size": 11939,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/044cd9a586d241f316ad32548dc1c761f3b1b3a5"
+    },
+    {
+      "path": "src/components/FeatureShowcase.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3bf79453907b63d8419327a785a31ba34130b65",
+      "size": 11601,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/c3bf79453907b63d8419327a785a31ba34130b65"
+    },
+    {
+      "path": "src/components/FeatureShowcaseWindows.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "933e0c8cfd4c66070e06eb678fb026503361a7b7",
+      "size": 8850,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/933e0c8cfd4c66070e06eb678fb026503361a7b7"
+    },
+    {
+      "path": "src/components/HeroCanvas.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05539127c43bbdcf0d85e10bca68bdd617e979da",
+      "size": 17500,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/05539127c43bbdcf0d85e10bca68bdd617e979da"
+    },
+    {
+      "path": "src/components/HeroSection.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03662f889662208f44e8e9c2a06646cd4ba097c9",
+      "size": 10848,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/03662f889662208f44e8e9c2a06646cd4ba097c9"
+    },
+    {
+      "path": "src/components/HowItWorks.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f67b4f2cd1e0189de3659d5544158c3e787c25d",
+      "size": 11365,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/5f67b4f2cd1e0189de3659d5544158c3e787c25d"
+    },
+    {
+      "path": "src/components/IndustriesPageShowcase.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "edeef26aeb38733499d365b651df2a41f5cbca9f",
+      "size": 23005,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/edeef26aeb38733499d365b651df2a41f5cbca9f"
+    },
+    {
+      "path": "src/components/InnerCtaBanner.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2d06126ad3fb6a580de9da0f310ed6e46bf9541",
+      "size": 4149,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/b2d06126ad3fb6a580de9da0f310ed6e46bf9541"
+    },
+    {
+      "path": "src/components/InnerPageHero.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be21f715b8b869f9910e65a4ac1b872acd516671",
+      "size": 3393,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/be21f715b8b869f9910e65a4ac1b872acd516671"
+    },
+    {
+      "path": "src/components/JsonLd.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b6c368da819a269b6937d22385d35c734640af7",
+      "size": 378,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/9b6c368da819a269b6937d22385d35c734640af7"
+    },
+    {
+      "path": "src/components/KineticPrimitives.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "751c0ee09651f5d0ebd654a362a9dda3e2a96076",
+      "size": 7535,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/751c0ee09651f5d0ebd654a362a9dda3e2a96076"
+    },
+    {
+      "path": "src/components/LaptopShowcase.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8247ffeb60663741b52440fb35b8d74e43722d9",
+      "size": 23790,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/b8247ffeb60663741b52440fb35b8d74e43722d9"
+    },
+    {
+      "path": "src/components/LogoMarquee.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fc4d49dd239b4c2672f33b017d6177b3d624408",
+      "size": 9084,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/5fc4d49dd239b4c2672f33b017d6177b3d624408"
+    },
+    {
+      "path": "src/components/Navbar.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "951eb01a9d7d415318f0bd2e337b2be9498c258f",
+      "size": 15411,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/951eb01a9d7d415318f0bd2e337b2be9498c258f"
+    },
+    {
+      "path": "src/components/PolicyPageShowcase.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3f955bd463d91fc262b01b4f8e18a290dc6f761",
+      "size": 14116,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/c3f955bd463d91fc262b01b4f8e18a290dc6f761"
+    },
+    {
+      "path": "src/components/PricingAuroraCanvas.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae061ce568798fdfe575152f3cb009037f2a8a05",
+      "size": 6197,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/ae061ce568798fdfe575152f3cb009037f2a8a05"
+    },
+    {
+      "path": "src/components/PricingSection.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfb57d33256b8595bcc6e55d9009c1c8b0df530d",
+      "size": 12460,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/dfb57d33256b8595bcc6e55d9009c1c8b0df530d"
+    },
+    {
+      "path": "src/components/ProjectsPageShowcase.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06b8289265e9d550c3c1d1a48f757524ff0413b9",
+      "size": 26763,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/06b8289265e9d550c3c1d1a48f757524ff0413b9"
+    },
+    {
+      "path": "src/components/ServiceLogos.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bee993da0edf83474d581ae78efd4c6ee427e459",
+      "size": 9331,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/bee993da0edf83474d581ae78efd4c6ee427e459"
+    },
+    {
+      "path": "src/components/ServicesDirectoryClient.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb8f5c485d9eba26dc18cca153532f015dcf7a3a",
+      "size": 5357,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/bb8f5c485d9eba26dc18cca153532f015dcf7a3a"
+    },
+    {
+      "path": "src/components/ServicesHub.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83b2845914f0e4d410fdea4f83b4a6d0e951f1b5",
+      "size": 20785,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/83b2845914f0e4d410fdea4f83b4a6d0e951f1b5"
+    },
+    {
+      "path": "src/components/ServicesPageShowcase.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb5cc9fa87925ebaa2d7d968cea19577e64e9ba4",
+      "size": 39217,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/cb5cc9fa87925ebaa2d7d968cea19577e64e9ba4"
+    },
+    {
+      "path": "src/components/SiteFooter.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4bf8545c3f425108d19e506b24ceff416bb42e6",
+      "size": 10210,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/d4bf8545c3f425108d19e506b24ceff416bb42e6"
+    },
+    {
+      "path": "src/components/SiteLoader.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a8946ded2431c951c41d1bde689cc33cc9134a3",
+      "size": 4412,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/9a8946ded2431c951c41d1bde689cc33cc9134a3"
+    },
+    {
+      "path": "src/components/SiteProtection.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eabccbed39a871b95626c745af54526b7960d53b",
+      "size": 3791,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/eabccbed39a871b95626c745af54526b7960d53b"
+    },
+    {
+      "path": "src/components/SmoothScrollProvider.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f24e95d7cd4ca6ea8e7e574c5b09bbf24f79fb8",
+      "size": 3025,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/6f24e95d7cd4ca6ea8e7e574c5b09bbf24f79fb8"
+    },
+    {
+      "path": "src/components/TestimonialsSection.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04e2374292ae3b552bc3a9bd721692bf6ab222c6",
+      "size": 8399,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/04e2374292ae3b552bc3a9bd721692bf6ab222c6"
+    },
+    {
+      "path": "src/components/ThemeCustomizerWidget.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac1e7583d55fe3ccb6e364c8ed3e03b4095d8940",
+      "size": 6803,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/ac1e7583d55fe3ccb6e364c8ed3e03b4095d8940"
+    },
+    {
+      "path": "src/components/ThemeProvider.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ad2f4498bff81f63ca0c34e9c965a10bbd5e41c",
+      "size": 2738,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/4ad2f4498bff81f63ca0c34e9c965a10bbd5e41c"
+    },
+    {
+      "path": "src/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "420e7015782e463e37be85adfaa962f9d628f17c",
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/trees/420e7015782e463e37be85adfaa962f9d628f17c"
+    },
+    {
+      "path": "src/lib/assurance.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d25e0807cd426dd2036370d500837b6dec05a2a",
+      "size": 1530,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/4d25e0807cd426dd2036370d500837b6dec05a2a"
+    },
+    {
+      "path": "src/lib/closing.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc7da59926176ff2631cc52b017101bea95ed130",
+      "size": 3207,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/cc7da59926176ff2631cc52b017101bea95ed130"
+    },
+    {
+      "path": "src/lib/contactNumbers.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac68e474e00640213470321cecb8a5321e94e3b8",
+      "size": 1055,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/ac68e474e00640213470321cecb8a5321e94e3b8"
+    },
+    {
+      "path": "src/lib/faq.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72e0bd3af5553a8f6cd075ed3c0c4e2dab3b5bc5",
+      "size": 2899,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/72e0bd3af5553a8f6cd075ed3c0c4e2dab3b5bc5"
+    },
+    {
+      "path": "src/lib/features.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3254dcd1300ad724ccbc9530bd3c16444f10212a",
+      "size": 4117,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/3254dcd1300ad724ccbc9530bd3c16444f10212a"
+    },
+    {
+      "path": "src/lib/hero.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "198450ac31b18b56a76b300939c6c5bed77ef6b7",
+      "size": 2647,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/198450ac31b18b56a76b300939c6c5bed77ef6b7"
+    },
+    {
+      "path": "src/lib/howItWorks.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bb9cdaab6e3f8ab26bcab790b8d53108872d842",
+      "size": 1545,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/5bb9cdaab6e3f8ab26bcab790b8d53108872d842"
+    },
+    {
+      "path": "src/lib/innerPages.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e46a1a9128797473cff5f257df0050180a4904e",
+      "size": 45378,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/4e46a1a9128797473cff5f257df0050180a4904e"
+    },
+    {
+      "path": "src/lib/marquee.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24df13b97547068683fb3e69a99e2c6162ce61a1",
+      "size": 931,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/24df13b97547068683fb3e69a99e2c6162ce61a1"
+    },
+    {
+      "path": "src/lib/navigation.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b97c22a61fddc9d009e61399f4f863e583b6a9fe",
+      "size": 807,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/b97c22a61fddc9d009e61399f4f863e583b6a9fe"
+    },
+    {
+      "path": "src/lib/policies.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5958c75a1cdc1ac40f6a57aacca5286b383b9009",
+      "size": 20355,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/5958c75a1cdc1ac40f6a57aacca5286b383b9009"
+    },
+    {
+      "path": "src/lib/pricing.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36c16e0730efb29c4c81b5099e805696cdde3628",
+      "size": 2659,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/36c16e0730efb29c4c81b5099e805696cdde3628"
+    },
+    {
+      "path": "src/lib/projects.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9ebaa584fd94bf6bb45c4c7a72ac2c4be5c6c2f",
+      "size": 13591,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/f9ebaa584fd94bf6bb45c4c7a72ac2c4be5c6c2f"
+    },
+    {
+      "path": "src/lib/seo.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "454b0de2648863715664c87b7dcfe6f8745cfaec",
+      "size": 7089,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/454b0de2648863715664c87b7dcfe6f8745cfaec"
+    },
+    {
+      "path": "src/lib/services.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4e427ea12cb683cf117d93eba31874cb5756122",
+      "size": 8573,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/c4e427ea12cb683cf117d93eba31874cb5756122"
+    },
+    {
+      "path": "src/lib/splitReveal.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0c166f22b4b4bf14b0645177f9caadbfe60b817",
+      "size": 4227,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/b0c166f22b4b4bf14b0645177f9caadbfe60b817"
+    },
+    {
+      "path": "src/lib/testimonials.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21d1c68227ce230afeb3bb3fb47dbc7347cb8e42",
+      "size": 6016,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/21d1c68227ce230afeb3bb3fb47dbc7347cb8e42"
+    },
+    {
+      "path": "src/lib/theme.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3286806627e01889e600924a44455c0d93f41241",
+      "size": 3199,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/3286806627e01889e600924a44455c0d93f41241"
+    },
+    {
+      "path": "src/lib/useReducedMotionPreference.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbca519d5678d94f8d3c2651b20be28cdcdc0a1c",
+      "size": 457,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/dbca519d5678d94f8d3c2651b20be28cdcdc0a1c"
+    },
+    {
+      "path": "tsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcbf354f48787d8ce8698cce00710d60cf8a131c",
+      "size": 735,
+      "url": "https://api.github.com/repos/Dhairya120/Technodorbit/git/blobs/fcbf354f48787d8ce8698cce00710d60cf8a131c"
+    }
+  ],
+  "truncated": false
+}
