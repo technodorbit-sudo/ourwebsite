@@ -4,11 +4,34 @@ import { ArrowUpRight, Globe2, Mail, Phone } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { InnerPageHero } from "@/components/InnerPageHero";
 import { ContactConsultationForm } from "@/components/ContactConsultationForm";
+import { AeoFaqSection } from "@/components/AeoFaqSection";
 import { JsonLd } from "@/components/JsonLd";
 import { SiteFooter } from "@/components/SiteFooter";
 import { CONTACT_PAGE_COPY } from "@/lib/innerPages";
-import { buildBreadcrumbJsonLd } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildWebPageAeoJsonLd } from "@/lib/seo";
 import { usePageSeo } from "@/lib/usePageSeo";
+
+const CONTACT_TITLE = "Contact Website, CRM & SEO Experts | Techno Dorbit";
+const CONTACT_DESC =
+  "Start your custom website, WordPress, Shopify store, CRM, ERP software, mobile app or SEO project across India with Techno Dorbit.";
+
+const CONTACT_AEO_FAQS = [
+  {
+    question: "How can I contact Techno Dorbit for a project quote?",
+    answer:
+      "You can submit your project brief directly on this page (which sends your details via email and WhatsApp), email technodorbit@gmail.com, or call +91 96875 67294.",
+  },
+  {
+    question: "What details should I share before starting a project?",
+    answer:
+      "Share your business type, the services you need (such as website, e-commerce, CRM/ERP, mobile app, branding, brochure, or automation), and any key goals or timeline notes.",
+  },
+  {
+    question: "Does Techno Dorbit serve clients outside Vadodara?",
+    answer:
+      "Yes. We work with clients in Vadodara, across Gujarat and India, as well as international businesses.",
+  },
+] as const;
 
 function ChannelIcon({ id }: { id: string }) {
   if (id === "email") return <Mail className="size-5 text-td-cyan" aria-hidden="true" />;
@@ -17,13 +40,18 @@ function ChannelIcon({ id }: { id: string }) {
 }
 
 export default function ContactPage() {
-  usePageSeo(
-    "Contact Website, CRM & SEO Experts | Techno Dorbit",
-    "Start your custom website, WordPress, Shopify store, CRM, ERP software, mobile app or SEO project across India with Techno Dorbit."
-  );
+  usePageSeo(CONTACT_TITLE, CONTACT_DESC, { path: "/contact" });
 
   return (
     <main id="top" className="relative min-h-screen bg-td-bg text-td-ink">
+      <JsonLd
+        data={buildWebPageAeoJsonLd({
+          title: CONTACT_TITLE,
+          description: CONTACT_DESC,
+          path: "/contact",
+          about: ["Contact Techno Dorbit", "Project Consultation", "Vadodara Gujarat India"],
+        })}
+      />
       <JsonLd
         data={buildBreadcrumbJsonLd([
           { name: "Home", path: "/" },
@@ -107,6 +135,15 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+
+      <AeoFaqSection
+        heading="Questions before you reach out"
+        faqs={CONTACT_AEO_FAQS}
+        relatedArticleSlugs={[
+          "how-much-does-custom-website-development-cost-in-india",
+          "how-to-choose-a-website-development-company-in-vadodara-and-india",
+        ]}
+      />
 
       <SiteFooter />
     </main>

@@ -7,11 +7,13 @@ import { InnerCtaBanner } from "@/components/InnerCtaBanner";
 import { JsonLd } from "@/components/JsonLd";
 import { SiteFooter } from "@/components/SiteFooter";
 import { ServiceLogoMark } from "@/components/ServiceLogos";
+import { BLOG_ARTICLES } from "@/lib/blog";
 import { getServiceBySlug } from "@/lib/innerPages";
 import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
   buildServiceDetailJsonLd,
+  buildWebPageAeoJsonLd,
 } from "@/lib/seo";
 import { usePageSeo } from "@/lib/usePageSeo";
 
@@ -21,7 +23,13 @@ export default function ServiceDetailPage() {
 
   usePageSeo(
     service ? service.seoTitle : "Service Not Found | Techno Dorbit",
-    service?.seoDescription
+    service?.seoDescription,
+    service
+      ? {
+          path: `/services/${service.slug}`,
+          keywords: service.keywords,
+        }
+      : { path: `/services/${slug}` }
   );
 
   if (!service) {
@@ -54,10 +62,22 @@ export default function ServiceDetailPage() {
     .map((relSlug) => getServiceBySlug(relSlug))
     .filter((item): item is NonNullable<typeof item> => Boolean(item));
 
+  const relatedGuides = BLOG_ARTICLES.filter((article) =>
+    article.relatedServiceSlugs.includes(service.slug)
+  ).slice(0, 3);
+
   return (
     <main id="top" className="relative min-h-screen bg-td-bg text-td-ink">
       <JsonLd data={buildServiceDetailJsonLd(service)} />
       <JsonLd data={buildFaqJsonLd(service.faqs)} />
+      <JsonLd
+        data={buildWebPageAeoJsonLd({
+          title: service.seoTitle,
+          description: service.seoDescription,
+          path: `/services/${service.slug}`,
+          about: [service.name, ...service.keywords],
+        })}
+      />
       <JsonLd
         data={buildBreadcrumbJsonLd([
           { name: "Home", path: "/" },
@@ -282,6 +302,34 @@ export default function ServiceDetailPage() {
                 </Link>
               ))}
             </div>
+
+            {relatedGuides.length > 0 && (
+              <div className="mt-10 rounded-[22px] border border-td-ink/[0.09] bg-td-panel p-6">
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <p className="text-[13px] font-medium uppercase tracking-[0.12em] text-td-aqua">
+                    Helpful Guides on {service.shortName}
+                  </p>
+                  <Link
+                    href="/blog"
+                    className="inline-flex items-center gap-1 text-[13px] font-medium text-td-cyan hover:text-td-aqua"
+                  >
+                    <span>All 10 guides</span>
+                    <ArrowRight className="size-3.5" />
+                  </Link>
+                </div>
+                <div className="mt-4 grid gap-3 md:grid-cols-3">
+                  {relatedGuides.map((guide) => (
+                    <Link
+                      key={guide.slug}
+                      href={`/blog/${guide.slug}`}
+                      className="rounded-xl border border-td-ink/[0.08] bg-td-bg/70 p-4 text-[14px] font-medium text-td-ink/88 transition-colors hover:border-td-cyan/40 hover:text-td-cyan"
+                    >
+                      {guide.title}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         </div>
       </section>

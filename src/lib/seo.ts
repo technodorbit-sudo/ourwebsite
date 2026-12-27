@@ -51,8 +51,28 @@ export const INDIA_CORE_KEYWORDS: readonly string[] = [
   "2D Animated Video Company India",
   "Website Development Agency in Vadodara",
   "Website Development Company Gujarat",
+  "E-commerce Website Development India",
+  "Business Automation and AI Solutions India",
+  "Brochure Design Services India",
+  "Logo Design and Branding India",
   "Techno Dorbit",
 ];
+
+export const CORE_SERVICE_ENTITIES: readonly string[] = [
+  "Website Development",
+  "E-commerce Website Development",
+  "Custom Software Development",
+  "CRM and ERP Solutions",
+  "Mobile Application Development",
+  "Logo Design and Branding",
+  "Brochure Design",
+  "Business Automation and AI Solutions",
+  "WordPress Development",
+  "Shopify Development",
+  "Technical SEO and Answer Engine Optimization (AEO)",
+  "Digital Marketing",
+  "2D Animated Videos",
+] as const;
 
 export interface PageMetadataOptions {
   title: string;
@@ -95,9 +115,9 @@ export function createPageMetadata({
       description,
       images: [
         {
-          url: "/opengraph-image",
-          width: 1200,
-          height: 630,
+          url: "/logo.png",
+          width: 300,
+          height: 300,
           alt: `${SITE_NAME} — Website Development, CRM, ERP & SEO Services in India`,
         },
       ],
@@ -106,7 +126,7 @@ export function createPageMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: ["/twitter-image"],
+      images: ["/logo.png"],
     },
     robots: {
       index: !noIndex,
@@ -130,12 +150,15 @@ export function buildGlobalGraphJsonLd() {
         "@type": ["Organization", "ProfessionalService", "LocalBusiness"],
         "@id": `${SITE_URL}/#organization`,
         name: SITE_NAME,
+        alternateName: "TechnoDorbit",
         url: SITE_URL,
         logo: {
           "@type": "ImageObject",
           url: `${SITE_URL}/logo.png`,
+          width: 300,
+          height: 300,
         },
-        image: `${SITE_URL}/opengraph-image`,
+        image: `${SITE_URL}/logo.png`,
         email: FOOTER_BRAND.email,
         telephone: [FOOTER_BRAND.phone, FOOTER_BRAND.secondaryPhone],
         description: FOOTER_BRAND.description,
@@ -152,10 +175,34 @@ export function buildGlobalGraphJsonLd() {
           telephone: p.number,
           email: FOOTER_BRAND.email,
           contactType: "sales",
+          availableLanguage: ["English", "Hindi", "Gujarati"],
           areaServed: ["IN", "Vadodara", "Gujarat", "Worldwide"],
         })),
-        knowsAbout: SERVICE_DETAIL_PAGES.map((s) => s.name),
-        serviceType: SERVICE_DETAIL_PAGES.map((s) => s.name),
+        knowsAbout: Array.from(
+          new Set([
+            ...CORE_SERVICE_ENTITIES,
+            ...SERVICE_DETAIL_PAGES.map((s) => s.name),
+          ])
+        ),
+        serviceType: Array.from(
+          new Set([
+            ...CORE_SERVICE_ENTITIES,
+            ...SERVICE_DETAIL_PAGES.map((s) => s.name),
+          ])
+        ),
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: "Techno Dorbit Digital, Software & Branding Services",
+          itemListElement: SERVICE_DETAIL_PAGES.map((service) => ({
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: service.name,
+              description: service.summary,
+              url: `${SITE_URL}/services/${service.slug}`,
+            },
+          })),
+        },
       },
       {
         "@type": "WebSite",
@@ -278,6 +325,132 @@ export function buildLocalVadodaraJsonLd() {
         },
       })),
     },
+  };
+}
+
+export function buildWebPageAeoJsonLd({
+  title,
+  description,
+  path,
+  about,
+  speakableSelectors = ["h1", "[data-aeo-summary]", "main p"],
+}: {
+  title: string;
+  description: string;
+  path: string;
+  about?: readonly string[];
+  speakableSelectors?: readonly string[];
+}) {
+  const normalizedPath = path === "/" ? "/" : `/${path.replace(/^\/+|\/+$/g, "")}`;
+  const pageUrl = `${SITE_URL}${normalizedPath === "/" ? "" : normalizedPath}`;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${pageUrl}/#webpage`,
+    url: pageUrl,
+    name: title,
+    description,
+    inLanguage: "en-IN",
+    isPartOf: {
+      "@id": `${SITE_URL}/#website`,
+    },
+    publisher: {
+      "@id": `${SITE_URL}/#organization`,
+    },
+    ...(about && about.length > 0
+      ? {
+          about: about.map((topic) => ({
+            "@type": "Thing",
+            name: topic,
+          })),
+        }
+      : {}),
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: speakableSelectors,
+    },
+  };
+}
+
+export interface ArticleSchemaInput {
+  slug: string;
+  title: string;
+  description: string;
+  directAnswer: string;
+  category: string;
+  publishedAt: string;
+  updatedAt: string;
+  keywords: readonly string[];
+}
+
+export function buildArticleJsonLd(article: ArticleSchemaInput) {
+  const url = `${SITE_URL}/blog/${article.slug}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": `${url}/#article`,
+    headline: article.title,
+    description: article.description,
+    abstract: article.directAnswer,
+    articleSection: article.category,
+    keywords: article.keywords.join(", "),
+    inLanguage: "en-IN",
+    datePublished: article.publishedAt,
+    dateModified: article.updatedAt,
+    url,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${url}/#webpage`,
+    },
+    author: {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
+    publisher: {
+      "@id": `${SITE_URL}/#organization`,
+    },
+    image: {
+      "@type": "ImageObject",
+      url: `${SITE_URL}/logo.png`,
+    },
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1", "[data-aeo-summary]"],
+    },
+  };
+}
+
+export function buildBlogCollectionJsonLd(
+  articles: ReadonlyArray<ArticleSchemaInput>
+) {
+  const blogUrl = `${SITE_URL}/blog`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "@id": `${blogUrl}/#blog`,
+    name: "Techno Dorbit Insights & AEO Knowledge Hub",
+    description:
+      "Practical guides answering common business questions about website development, e-commerce, custom software, CRM, ERP, mobile apps, branding, brochures, and business automation.",
+    url: blogUrl,
+    inLanguage: "en-IN",
+    publisher: {
+      "@id": `${SITE_URL}/#organization`,
+    },
+    blogPost: articles.map((article) => ({
+      "@type": "BlogPosting",
+      headline: article.title,
+      description: article.description,
+      url: `${SITE_URL}/blog/${article.slug}`,
+      datePublished: article.publishedAt,
+      dateModified: article.updatedAt,
+      author: {
+        "@type": "Organization",
+        name: SITE_NAME,
+      },
+    })),
   };
 }
 

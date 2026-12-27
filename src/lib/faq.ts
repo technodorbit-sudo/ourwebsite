@@ -55,6 +55,20 @@ export const FAQ_ITEMS: readonly FaqItem[] = [
     sourceLabel: "Trusted Security",
   },
   {
+    id: "automation-ai",
+    question: "How does Techno Dorbit help with business automation and AI solutions?",
+    answer:
+      "We automate repetitive business tasks—such as lead capture, WhatsApp and email follow-ups, billing notifications, inventory sync, and AI-assisted inquiry routing or workflow assistants—connected directly to your website, CRM, or ERP.",
+    sourceLabel: "Automation & AI",
+  },
+  {
+    id: "branding-brochure",
+    question: "Do you handle custom logo design, brand identity and brochure design?",
+    answer:
+      "Yes. We design custom brand logos, visual identity guidelines, multi-page corporate and product brochures, pamphlets, flyers, and social creatives delivered in print-ready PDF and digital formats.",
+    sourceLabel: "Branding & Print",
+  },
+  {
     id: "support",
     question:
       "Does Techno Dorbit provide website development, SEO and ongoing support across India?",

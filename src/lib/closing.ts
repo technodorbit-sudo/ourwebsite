@@ -78,6 +78,7 @@ export const FOOTER_COLUMNS: readonly FooterColumnGroup[] = [
     links: [
       { label: "About", href: "/about" },
       { label: "Projects", href: "/projects" },
+      { label: "Blog & Guides", href: "/blog" },
       { label: "FAQ", href: "/#faq" },
       { label: "Contact", href: "/contact" },
       { label: "technodorbit@gmail.com", href: "mailto:technodorbit@gmail.com" },

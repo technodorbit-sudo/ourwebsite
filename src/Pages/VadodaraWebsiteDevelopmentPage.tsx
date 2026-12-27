@@ -20,6 +20,7 @@ import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
   buildLocalVadodaraJsonLd,
+  buildWebPageAeoJsonLd,
 } from "@/lib/seo";
 import { usePageSeo } from "@/lib/usePageSeo";
 
@@ -28,13 +29,24 @@ const GUJARAT_PROJECTS = FEATURED_PROJECTS.filter((project) =>
 );
 
 export default function VadodaraWebsiteDevelopmentPage() {
-  usePageSeo(VADODARA_PAGE_SEO.title, VADODARA_PAGE_SEO.description);
+  usePageSeo(VADODARA_PAGE_SEO.title, VADODARA_PAGE_SEO.description, {
+    path: VADODARA_PAGE_SEO.path,
+    keywords: VADODARA_PAGE_SEO.keywords,
+  });
   const phones = getContactPhones();
 
   return (
     <main id="top" className="relative min-h-screen bg-td-bg text-td-ink">
       <JsonLd data={buildLocalVadodaraJsonLd()} />
       <JsonLd data={buildFaqJsonLd(VADODARA_FAQS)} />
+      <JsonLd
+        data={buildWebPageAeoJsonLd({
+          title: VADODARA_PAGE_SEO.title,
+          description: VADODARA_PAGE_SEO.description,
+          path: VADODARA_PAGE_SEO.path,
+          about: VADODARA_PAGE_SEO.keywords,
+        })}
+      />
       <JsonLd
         data={buildBreadcrumbJsonLd([
           { name: "Home", path: "/" },

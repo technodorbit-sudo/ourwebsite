@@ -1,0 +1,80 @@
+# Techno Dorbit
+
+> Techno Dorbit is an IT, website development, custom software, automation, branding, and digital growth agency based in Vadodara, Gujarat, India, serving startups, SMEs, and enterprises across India and worldwide.
+
+- Website: https://technodorbit.com
+- Email: technodorbit@gmail.com
+- Phone / WhatsApp: +91 96875 67294 | +91 94089 60797
+- Location: Vadodara, Gujarat, India
+- Instagram: https://www.instagram.com/technodorbit/
+
+## Core Capabilities
+
+Techno Dorbit helps businesses establish digital credibility, automate daily operations, and grow online visibility across:
+
+1. **Website Development** — Custom-coded responsive business websites, React/web applications, and WordPress websites.
+2. **E-commerce Website Development** — Custom storefronts and Shopify store setup, theme customization, UPI/Razorpay checkout, and order tracking.
+3. **Custom Software Development** — Tailored web portals, internal dashboards, and business software engineered around exact workflows.
+4. **CRM and ERP Solutions** — Custom customer/lead pipelines, follow-up tracking, inventory control, billing workflows, and multi-department ERP systems.
+5. **Mobile Application Development** — Scalable Android, iOS, and business companion applications synced with web backends, CRM, or ERP.
+6. **Logo Design and Branding** — Custom brand logos, visual identity systems, wordmarks, and digital/print brand assets.
+7. **Brochure Design** — Multi-page corporate profiles, technical product catalogues, pamphlets, flyers, and print-ready PDFs.
+8. **Business Automation and AI Solutions** — Automated lead routing, WhatsApp and email workflow triggers, operational reporting, and AI-assisted inquiry/process automation.
+9. **SEO & Digital Marketing** — Technical SEO, on-page/off-page SEO, Answer Engine Optimization (AEO), Google Ads, and Meta Ads.
+10. **Animated Videos & Motion Graphics** — 2D animated explainer videos, product demos, and promotional motion reels.
+
+## Primary Website Pages
+
+- [Home](https://technodorbit.com/): Full overview of Techno Dorbit's digital services, process, assurance, and FAQs.
+- [About Techno Dorbit](https://technodorbit.com/about): Mission, vision, core values, working process, and ownership principles.
+- [All Services](https://technodorbit.com/services): Directory of core web, software, branding, video, and growth services.
+- [Projects & Portfolio](https://technodorbit.com/projects): Real client websites, enterprise dairy CRM, 6-page print brochure booklet, and brand logo marks.
+- [Industries Served](https://technodorbit.com/industries): Solutions for Retail & D2C, Manufacturing & B2B, Healthcare, Education, Real Estate, and Professional Services.
+- [Vadodara & Gujarat Services](https://technodorbit.com/website-development-company-in-vadodara): Regional website, software, and SEO delivery across Vadodara and Gujarat.
+- [Blog & Guides](https://technodorbit.com/blog): Question-driven guides covering websites, e-commerce, CRM/ERP, mobile apps, branding, brochures, automation, and AEO/SEO.
+- [Contact](https://technodorbit.com/contact): Direct project inquiry form, email, phone, and WhatsApp channels.
+
+## Individual Service Pages
+
+- [Custom Website Development](https://technodorbit.com/services/custom-website-development)
+- [WordPress Development](https://technodorbit.com/services/wordpress-development)
+- [Shopify Development](https://technodorbit.com/services/shopify-development)
+- [CRM Development](https://technodorbit.com/services/crm-development)
+- [ERP Development](https://technodorbit.com/services/erp-development)
+- [SEO Services](https://technodorbit.com/services/seo-services)
+- [Graphic Design & Branding](https://technodorbit.com/services/graphic-design-branding)
+- [Digital Marketing](https://technodorbit.com/services/digital-marketing)
+- [Animated Videos & Motion Graphics](https://technodorbit.com/services/animated-videos-motion-graphics)
+- [Application Development](https://technodorbit.com/services/application-development)
+
+## Client Portfolio Highlights
+
+- **Baroda Events** (Vadodara, Gujarat): Luxury wedding planning and turnkey event website showcase.
+- **Acuvon Consulting** (KSA & UAE): Bilingual EN / Arabic management consulting corporate platform.
+- **Heer Consultancy** (Ahmedabad, Gujarat): Tax, ITR, GST, PAN, and PF/ESI consultancy website.
+- **DS ShopLine**: D2C fashion e-commerce storefront with category shelves, cart, and order tracking.
+- **ShubhWeds Invite**: Seasonal digital wedding invitation microsite with event chapters and live RSVP.
+- **KALP Dairy CRM**: Enterprise dairy operations CRM for herd tracking, shift milk logs, IoT chiller monitoring, and farm P&L.
+- **Aromines Corporation**: 6-page industrial minerals print brochure booklet and interactive web catalogue.
+- **Brand Identity Marks**: Custom logos for Bhavu Graphics, Marwadi Milan, and Shree Ganesh.
+
+## Knowledge Guides (Blog)
+
+- [How Much Does Custom Website Development Cost in India?](https://technodorbit.com/blog/how-much-does-custom-website-development-cost-in-india)
+- [Shopify vs. Custom E-Commerce Website Development](https://technodorbit.com/blog/shopify-vs-custom-ecommerce-website-development)
+- [When Does a Business Need Custom Software Development?](https://technodorbit.com/blog/when-does-a-business-need-custom-software-development)
+- [CRM vs. ERP Solutions: What Is the Difference?](https://technodorbit.com/blog/crm-vs-erp-solutions-what-is-the-difference)
+- [How Should Businesses Plan Mobile Application Development?](https://technodorbit.com/blog/how-to-plan-mobile-application-development-for-your-business)
+- [What Makes Effective Logo Design and Brand Identity?](https://technodorbit.com/blog/what-makes-effective-logo-design-and-brand-identity)
+- [How to Design a Company Brochure for B2B Sales](https://technodorbit.com/blog/how-to-design-a-company-brochure-for-b2b-sales)
+- [How Business Automation and AI Solutions Save Time](https://technodorbit.com/blog/how-business-automation-and-ai-solutions-save-time)
+- [What Is Answer Engine Optimization (AEO) and Technical SEO?](https://technodorbit.com/blog/what-is-answer-engine-optimization-aeo-and-technical-seo)
+- [How to Choose a Website Development Company in Vadodara & India](https://technodorbit.com/blog/how-to-choose-a-website-development-company-in-vadodara-and-india)
+
+## Policies
+
+- [Privacy Policy](https://technodorbit.com/privacy-policy)
+- [Terms & Conditions](https://technodorbit.com/terms-and-conditions)
+- [Refund & Cancellation Policy](https://technodorbit.com/refund-policy)
+- [Cookie Policy](https://technodorbit.com/cookie-policy)
+- [Disclaimer](https://technodorbit.com/disclaimer)

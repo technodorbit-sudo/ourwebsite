@@ -24,5 +24,6 @@ export const NAV_LINKS: NavLinkItem[] = [
   { id: "services", label: "Services", href: "/services" },
   { id: "industries", label: "Industries", href: "/industries" },
   { id: "projects", label: "Projects", href: "/projects" },
+  { id: "blog", label: "Blog & Guides", href: "/blog" },
   { id: "contact", label: "Contact", href: "/contact" },
 ];
