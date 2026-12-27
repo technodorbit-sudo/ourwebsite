@@ -19,7 +19,7 @@ import {
 } from "@/lib/seo";
 import { usePageSeo } from "@/lib/usePageSeo";
 
-const HOME_TITLE = "Website Development Company in India | Techno Dorbit";
+const HOME_TITLE = "Techno Dorbit | Website & Software Development Company";
 const HOME_DESC =
   "Techno Dorbit is a website development company in India building custom websites, Shopify & WordPress stores, CRM, ERP software, mobile apps and SEO.";
 
